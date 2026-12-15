@@ -9,7 +9,7 @@
 1. 下载[CHROMAFOLD.html](https://github.com/qwertasdfgzxcvbyuiopghjklcvbnm/chromafold/releases/download/Tag/CHROMAFOLD.html)
 2. 用浏览器打开下载的文件，无需安装或联网。GitHub 的代码预览页不能直接玩。
 3. 电脑用方向键或 WASD，手机可滑动棋盘或点方向按钮。卡住时可撤销，也可以让提示器从当前局面找下一步。
-4. 考AI可以直接下载[CHROMAFOLD-挑战题库.json](https://github.com/qwertasdfgzxcvbyuiopghjklcvbnm/chromafold/releases/download/Tag/CHROMAFOLD-.json)
+4. 考AI可以直接下载[CHROMAFOLD-挑战题库.json](https://github.com/qwertasdfgzxcvbyuiopghjklcvbnm/chromafold/releases/download/Tag/CHROMAFOLD.json)
 
 进度保存在当前浏览器；换设备可在游戏内导出、导入存档。
 
