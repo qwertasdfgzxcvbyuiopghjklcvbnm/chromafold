@@ -14,7 +14,7 @@
 
 ## 推广视频
 
-[观看或下载 52 秒竖屏宣传片](./trailer.mp4) · [下载封面](./cover.jpg)
+[观看或下载 52 秒竖屏宣传片](https://github.com/qwertasdfgzxcvbyuiopghjklcvbnm/chromafold/releases/download/Tag/trailer.mp4) · [下载封面](https://github.com/qwertasdfgzxcvbyuiopghjklcvbnm/chromafold/releases/download/Tag/cover.jpg)
 
 ## 致谢
 
