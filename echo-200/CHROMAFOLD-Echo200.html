@@ -1,0 +1,911 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e9f7f1"><title>翻印：迟一拍 · 二百关</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MiA1NiI+CiAgPHBhdGggZD0iTTI2IDIgNDkgMTR2MjdMMjYgNTQgMyA0MVYxNFoiIGZpbGw9IiMyYTM4NWUiIHN0cm9rZT0iIzI2Mzc1OCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTI2IDMuNSA0NyAxNSAyNiAyNiA1IDE1WiIgZmlsbD0iI2ZmZjVkYiIvPgogIDxwYXRoIGQ9Ik01IDE4IDI0LjUgMjguNXYyMkw1IDQwWiIgZmlsbD0iI2ZmNzc2ZSIvPgogIDxwYXRoIGQ9Ik00NyAxOCAyNy41IDI4LjV2MjJMNDcgNDBaIiBmaWxsPSIjM2M4Y2Y0Ii8+CiAgPHBhdGggZD0ibTI2IDkgMTAgNi0xMCA1LTEwLTVaIiBmaWxsPSIjZmZjNDQyIi8+CiAgPGVsbGlwc2UgY3g9IjE1IiBjeT0iMzQiIHJ4PSI1LjIiIHJ5PSI2LjciIHRyYW5zZm9ybT0icm90YXRlKC0yNiAxNSAzNCkiIGZpbGw9IiNmZmY4ZTciLz4KICA8cGF0aCBkPSJtMzcgMjYgNiA0LTYgMTAtNi00WiIgZmlsbD0iI2ZmZjhlNyIvPgo8L3N2Zz4K"><style>
+:root{font-family:"Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;color:#253c57;--ink:#203650;--echo:#694494}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:linear-gradient(150deg,#eaf9ed,transparent 80%),repeating-linear-gradient(118deg,#fff8 0 2px,transparent 2px 5px),#f2eee1}button,select{font:inherit;color:inherit;padding:7px 12px;border:1px solid #aabbc4;background:linear-gradient(#fffef9,#f8f8ec);border-radius:9px;min-height:44px;cursor:pointer;touch-action:manipulation}button:hover,select:hover{background:#fcfff9;border-color:#648d9a}button:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #a36abc;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}button[aria-pressed=true]{background:#ece1f5;color:#51337a;border-color:#a18fba}small{letter-spacing:.08em}[hidden]{display:none!important}
+header,main,footer{max-width:1030px;margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;padding:13px 17px;gap:8px}.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;font-weight:900;font-size:1.65rem;line-height:1}.brand small{font:700 8px system-ui;letter-spacing:.15em;display:block;margin-top:5px;color:#4d667d}.brand em{font-style:normal;font-size:.67em;color:#70519b;border-left:1px solid #b2beca;padding-left:9px}
+.stage{height:clamp(370px,58vh,540px);position:relative;border:1px solid #a3c5c7;border-radius:19px 19px 12px 12px;background:radial-gradient(ellipse at 44% 67%,#f1f0d8 0,#d5ecdd 32%,#afdbeb 95%);isolation:isolate;box-shadow:0 8px 32px #47687926;overflow:hidden}.stage:before{content:"";position:absolute;inset:9px;border:1px solid #fff9;border-radius:13px;pointer-events:none}.stage:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(#527a9b48 .65px,transparent .65px) 0 0/7px 7px;mask-image:linear-gradient(to bottom,#000,transparent 60%)}.titleplate,.beatbox,.count,.flat{position:absolute;z-index:1}.titleplate{top:20px;left:23px;pointer-events:none}#issue{display:inline-block;background:#244b69;color:#fff8e7;border-radius:999px;padding:3px 9px;font:700 .73rem ui-monospace,monospace;letter-spacing:.08em}.titleplate h1{font-size:clamp(1.65rem,4vw,2.65rem);margin:5px 0 3px;line-height:1.14}.titleplate p{margin:3px 0;font-size:.82rem;color:#315663}.beatbox{right:23px;top:21px;text-align:right;pointer-events:none}.beatbox strong{display:block;font:800 clamp(1.15rem,4vw,1.8rem) ui-monospace,monospace}.beatbox small{font-size:.69rem}.count{left:19px;bottom:16px;font-size:.8rem;background:#fff9eddf;border:1px solid white;border-radius:999px;padding:7px 10px;pointer-events:none}.flat{right:17px;bottom:14px;min-height:39px}.stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.desk{display:grid;grid-template-columns:auto 1fr auto auto;gap:11px;align-items:center;margin-top:12px;padding:9px;background:#fff9;border:1px solid #ccd8ce;border-radius:12px}.levels{display:flex;align-items:center;gap:7px;font-size:.82rem}.levels select{max-width:176px}.faces{display:grid;gap:4px}.faces div{display:flex;align-items:center;gap:5px;font-size:.76rem;min-height:17px}.faces strong{white-space:nowrap}.faces span{display:flex;gap:2px}.faces b,.face{display:inline-flex;width:19px;height:19px;align-items:center;justify-content:center;border-radius:4px;color:white;font-size:.76rem}.face{width:15px;height:15px;font-size:.59rem}#echo-stone{color:var(--echo)}.queue{color:var(--echo);border:1px solid #c7a8df;background:linear-gradient(130deg,#fff8fd,#ece4f8);border-radius:9px;min-width:135px;padding:4px 7px}.queue div{display:flex;align-items:center;justify-content:space-between;gap:6px}.queue b{font:800 1.35rem ui-monospace,monospace}.queue small{font-size:.69rem;font-weight:750;white-space:nowrap}.queue>span{font-size:.68rem}.command,.arrows,.edit{display:flex;gap:5px}.arrows button{font-size:1.3rem;font-weight:850;padding:2px 7px;min-width:43px}.edit button{padding:4px 8px;font-size:.82rem;white-space:nowrap}#status{margin:8px 1px 0;min-height:21px;font-size:.8rem;color:#41627a}details{font-size:.79rem;padding:3px 1px;color:#476078}summary{cursor:pointer;width:max-content;padding:5px 0}details p{margin:3px 0 7px}footer{font-size:.78rem;color:#4e6a7b;border-top:1px dashed #bbc9c3;margin-top:8px}footer div{display:flex;gap:4px}
+dialog{color:var(--ink);background:#fffdf3;max-width:min(570px,calc(100% - 24px));max-height:calc(100% - 24px);padding:17px 20px;border-radius:16px;border:1px solid #9eacc3;box-shadow:0 13px 50px #1e3b6260}dialog::backdrop{background:#22384c88}.dialog-head{display:flex;justify-content:space-between;gap:8px}.dialog-head small{color:#68508a;font-weight:750}.dialog-head h2{margin:4px 0}.dialog-head button{font-size:1.6rem;line-height:1}#rules-list{list-style:none;padding:0;margin:.3em 0}#rules-list li{padding:6px 0;border-bottom:1px solid #e1dfd8;display:flex;align-items:center;gap:8px;font-size:.85rem;line-height:1.55}#rules-list canvas{flex:none;width:36px;height:36px}dialog p{font-size:.85rem;line-height:1.6}.dialog-actions{display:flex;justify-content:flex-end;gap:6px}.primary{background:#654993;color:white;border-color:#654993}.primary:hover{background:#48336d;color:white}
+@media(max-width:1060px){main{margin:0 14px}}@media(max-width:720px){header,footer{padding:10px 11px}.brand{font-size:1.34rem}.brand img{width:37px;height:37px}main{margin:0 8px}.stage{height:clamp(340px,51vh,465px)}.titleplate{top:15px;left:14px}.titleplate p{font-size:.71rem;max-width:165px}.beatbox{top:15px;right:14px}.count{left:12px;bottom:11px}.flat{right:12px;bottom:11px}.desk{grid-template-columns:1fr auto;gap:7px;padding:7px;margin-top:8px}.levels{grid-column:1;grid-row:1}.levels span{display:none}.levels select{max-width:155px;font-size:.76rem}.faces{grid-column:1;grid-row:2}.queue{grid-column:2;grid-row:1/3;min-width:120px}.command{grid-column:1/3;justify-content:space-between}.arrows,.edit{gap:3px}.edit button{padding:4px 6px}}
+@media(max-width:340px){.desk{gap:5px}.arrows button{min-width:40px}.edit button{min-width:39px;padding:4px}.faces .face{width:13px}}
+
+header>button{white-space:nowrap}
+.levels{display:grid;grid-template-columns:1fr;gap:3px}.levels select{min-height:38px;width:100%;font-size:.78rem}#saved-note{font-size:.71rem;color:#955433}.faces .face{font-style:normal}.levelplate{min-width:90px}#level-title{max-width:70vw}.titleplate #issue{font-family:ui-monospace,"Microsoft YaHei",sans-serif}#stage{background:radial-gradient(ellipse at 45% 69%,#f9f3d7 2%,#d8eee2 35%,#b5deef 96%)}@media(max-width:720px){.levels{grid-template-columns:minmax(75px,1fr) minmax(72px,1fr);grid-column:1/3;gap:5px}.levels select{max-width:none;min-width:0}.queue{grid-row:2;min-width:104px}.titleplate{max-width:64%}.desk{grid-template-columns:1fr auto}}
+
+</style></head>
+<body><header><a class="brand" href="#stage"><img width="44" height="44" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MiA1NiI+CiAgPHBhdGggZD0iTTI2IDIgNDkgMTR2MjdMMjYgNTQgMyA0MVYxNFoiIGZpbGw9IiMyYTM4NWUiIHN0cm9rZT0iIzI2Mzc1OCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPHBhdGggZD0iTTI2IDMuNSA0NyAxNSAyNiAyNiA1IDE1WiIgZmlsbD0iI2ZmZjVkYiIvPgogIDxwYXRoIGQ9Ik01IDE4IDI0LjUgMjguNXYyMkw1IDQwWiIgZmlsbD0iI2ZmNzc2ZSIvPgogIDxwYXRoIGQ9Ik00NyAxOCAyNy41IDI4LjV2MjJMNDcgNDBaIiBmaWxsPSIjM2M4Y2Y0Ii8+CiAgPHBhdGggZD0ibTI2IDkgMTAgNi0xMCA1LTEwLTVaIiBmaWxsPSIjZmZjNDQyIi8+CiAgPGVsbGlwc2UgY3g9IjE1IiBjeT0iMzQiIHJ4PSI1LjIiIHJ5PSI2LjciIHRyYW5zZm9ybT0icm90YXRlKC0yNiAxNSAzNCkiIGZpbGw9IiNmZmY4ZTciLz4KICA8cGF0aCBkPSJtMzcgMjYgNiA0LTYgMTAtNi00WiIgZmlsbD0iI2ZmZjhlNyIvPgo8L3N2Zz4K" alt=""><span>翻印 <em>迟一拍</em><small>CHROMAFOLD / 200 ECHO STUDIES</small></span></a><button data-action="rules">玩法说明</button></header>
+<main><section class="stage" id="stage" aria-label="翻印棋盘" tabindex="-1"><div class="titleplate"><div id="issue">01</div><h1 id="level-title">迟一拍</h1><p id="subtitle"></p></div><div class="beatbox"><strong id="step-count">0</strong><small>已走拍数</small></div><canvas tabindex="0" id="board" aria-label="六面棋盘，可点相邻格或滑动移动"></canvas><span id="ink-count" class="count">印记 0 / 0</span><button class="flat" data-action="flat" aria-pressed="false">平面图</button></section>
+<section class="desk" aria-label="印刷台"><div class="levels"><select id="chapters" aria-label="选择章节"></select><select id="levels" aria-label="选择关卡"></select></div><div class="faces"><div><strong>主印</strong><b id="main-bottom"></b><span id="main-faces"></span></div><div id="echo-stone"><strong>回声</strong><b id="echo-bottom"></b><span id="echo-faces"></span></div></div><div id="queue-wrap" class="queue"><div><small>回声下一拍</small><b id="queue">—</b></div><span id="mirror">同向</span></div>
+<div class="command"><div class="arrows" aria-label="方向操作"><button data-dir="U" aria-label="向上">↑</button><button data-dir="L" aria-label="向左">←</button><button data-dir="D" aria-label="向下">↓</button><button data-dir="R" aria-label="向右">→</button></div><div class="edit"><button data-action="undo">撤销</button><button data-action="restart">重开</button></div></div></section>
+<p id="status" role="status" aria-live="polite"></p><details><summary>本关说明</summary><p id="intro"></p></details></main>
+<footer><span>纸上印房 ／ 回声版 <span id="saved-note"></span></span><div><button data-action="sound" aria-pressed="false">声音关</button><button data-action="motion" aria-pressed="false">动效关</button></div></footer>
+<dialog id="rules"><div class="dialog-head"><div><small>读印 · 01</small><h2>迟一拍的规矩</h2></div><form method="dialog"><button aria-label="关闭规则">×</button></form></div><ul id="rules-list"></ul><p>方向键 / WASD 翻印；Z 撤销，R 重开。触屏可用方向按钮、点相邻格或滑动。</p></dialog>
+<dialog id="victory"><div class="dialog-head"><div><small>印样已装订</small><h2>收印！</h2></div><form method="dialog"><button aria-label="关闭通关">×</button></form></div><p id="result"></p><div class="dialog-actions"><button data-action="restart">再玩一遍</button><button data-action="next" class="primary">下一关 →</button></div></dialog>
+<script>
+/* CHROMAFOLD / 迟一拍 — pure rules for physical faces and the echo queue. */
+(()=>{
+'use strict';
+const DIR=Object.freeze({U:[0,-1],R:[1,0],D:[0,1],L:[-1,0]});
+const INV={U:'D',D:'U',R:'L',L:'R'}, WET=[0,2,1,4,3];
+const ROT={
+  U:[4,2,0,3,1,5],R:[5,3,2,0,4,1],D:[2,4,1,3,0,5],L:[3,5,2,1,4,0],
+  Q:[0,1,3,4,5,2],E:[0,1,5,2,3,4],
+};
+const target=t=>'TDNAB'.includes(t[0]);
+function prepare(raw){
+  let all=0n,count=0;
+  const duet=[],tiles=Object.freeze([...raw.tiles]);
+  const bits=tiles.map((t,p)=>{
+    if(!target(t))return 0n;
+    if(t[0]==='D')duet.push(p);
+    const bit=1n<<BigInt(count++);all|=bit;return bit;
+  });
+  return Object.freeze({...raw,tiles,bits:Object.freeze(bits),all,duet:Object.freeze(duet),
+    duetMask:duet.reduce((m,p)=>m|bits[p],0n),count});
+}
+const cube=([x,y],faces)=>({x,y,o:[0,1,2,3,4,5],faces:faces?[...faces]:[0,0,0,0,0,0]});
+function initial(l){return {main:cube(l.start,l.startInk),echo:l.echoStart?cube(l.echoStart,l.echoInk):null,q:'',mirror:false,mask:0n,moves:0};}
+function validAction(l,a){return typeof a==='string'&&(Object.hasOwn(DIR,a)||(!l.echoStart&&(a==='Q'||a==='E')));}
+function effectiveEcho(s){return s.echo?(s.mirror?INV[s.q]||'':s.q):'';}
+function tile(l,x,y){return x>=0&&x<l.w&&y>=0&&y<l.h?l.tiles[y*l.w+x]:'#';}
+function within(c,p){return !p||!!c&&c.x===p[0]&&c.y===p[1];}
+function won(l,s){return Number.isSafeInteger(s.moves)&&s.moves>=0&&(s.mask&l.all)===l.all&&within(s.main,l.exit)&&within(s.echo,l.echoExit);}
+function roll(o,a){return ROT[a]?ROT[a].map(j=>o[j]):null;}
+function accepts(a,ink){
+  if(a==='#')return false;
+  if(!ink)return true;
+  if(a==='!')return false;
+  if('TDAB'.includes(a[0]))return ink===+a[1];
+  if(a[0]==='N')return ink===WET[+a[1]];
+  return true;
+}
+const stall=(c,a)=>({from:c,to:c,action:a,frames:[],landed:null,bump:!!a,index:-1,ink:0});
+function attempt(l,c,a){
+  const rejected=()=>stall(c,a);
+  if(!a)return rejected();
+  let p=c.y*l.w+c.x,{x,y}=c,seen;
+  if(a==='Q'||a==='E'){
+    if(l.tiles[p]!=='C')return rejected();
+    const o=roll(c.o,a),to={x,y,o,faces:c.faces.slice()};
+    return {from:c,to,action:a,frames:[{kind:'spin',action:a,x,y,o}],landed:null,bump:false,index:-1,ink:0};
+  }
+  const [dx,dy]=DIR[a],o=roll(c.o,a),faces=c.faces.slice(), bottom=o[1],ink=faces[bottom];
+  do{
+    let t=tile(l,x+dx,y+dy);
+    if(!accepts(t,ink)){
+      if(seen!=='I')return rejected();
+      break;
+    }
+    x+=dx;y+=dy;seen=t;p=y*l.w+x;
+  }while(seen==='I');
+  const frames=[{kind:'roll',action:a,x:c.x+dx,y:c.y+dy,o}];
+  if(x!==c.x+dx||y!==c.y+dy)frames.push({kind:'slide',action:a,x,y,o});
+  if(seen[0]==='P')faces[bottom]=+seen[1];
+  else if(seen==='W')faces[bottom]=0;
+  else if(seen[0]==='N'&&ink)faces[bottom]=+seen[1];
+  let pose=o;
+  if(seen==='G'||seen==='H'){
+    const turn=seen==='G'?'E':'Q';
+    pose=roll(o,turn);frames.push({kind:'spin',action:turn,x,y,o:pose});
+  }
+  return {from:c,to:{x,y,o:pose,faces},action:a,frames,landed:seen,bump:false,index:p,ink};
+}
+const same=(a,b)=>a.x===b.x&&a.y===b.y;
+function resolveDock(l,m,e){
+  if(!e)return [m,e,false];
+  let stopMain=false,stopEcho=false;
+  if(!same(m.from,e.from)&&same(m.from,e.to)&&same(e.from,m.to)&&
+      (m.landed==='O'||e.landed==='O')){
+    stopMain=stopEcho=true;
+  }else if(same(m.to,e.to)&&tile(l,m.to.x,m.to.y)==='O'){
+    const mp=same(m.from,m.to),ep=same(e.from,e.to);
+    if(!mp&&!ep)stopMain=stopEcho=true;
+    else if(!mp)stopMain=true;
+    else if(!ep)stopEcho=true;
+  }
+  return [stopMain?stall(m.from,m.action):m,stopEcho?stall(e.from,e.action):e,stopMain||stopEcho];
+}
+function swapBottom(a,b){
+  const aInk=a.faces[a.o[1]],bInk=b.faces[b.o[1]];
+  if(aInk===bInk)return [a,b,false];
+  const af=[...a.faces],bf=[...b.faces];af[a.o[1]]=bInk;bf[b.o[1]]=aInk;
+  return [{...a,faces:af},{...b,faces:bf},true];
+}
+function trace(l,s,a){
+  if(won(l,s)||!validAction(l,a))return null;
+  let main=attempt(l,s.main,a);
+  if(!s.echo&&main.bump)return null;
+  const echoAction=effectiveEcho(s);
+  let echo=s.echo?attempt(l,s.echo,echoAction):null, narrow=false;
+  [main,echo,narrow]=resolveDock(l,main,echo);
+  const events=[];
+  if(narrow)events.push('narrow');
+  let mask=s.mask, mirror=s.mirror;
+  for(const [tag,r] of [['main',main],['echo',echo]]){
+    if(!r)continue;
+    if(r.bump)events.push(tag+':blocked');
+    if(!r.landed)continue;
+    const t=r.landed[0];
+    if(t==='P')events.push(tag+':ink');
+    if(t==='W'&&r.ink)events.push(tag+':wash');
+    if(t==='N'&&r.ink)events.push(tag+':negative');
+    if(r.ink&&(t==='T'||t==='N'||(t==='A'&&tag==='main')||(t==='B'&&tag==='echo')))mask|=l.bits[r.index];
+  }
+  if(main.landed==='M'&&s.echo){mirror=!mirror;events.push('mirror');}
+  if(main.landed?.[0]==='D'&&main.ink&&echo?.landed?.[0]==='D'&&echo.ink&&main.index!==echo.index){
+    if((mask&l.duetMask)!==l.duetMask)events.push('duet');
+    mask|=l.duetMask;
+  }
+  if(mask!==s.mask)events.push('stamp');
+  let m=main.to,e=echo?.to||null;
+  if(e&&same(m,e)&&(main.landed==='X'||echo.landed==='X')){
+    let changed=false;
+    [m,e,changed]=swapBottom(m,e);
+    if(changed)events.push('swap');
+  }
+  return {main,echo,echoAction,events,state:{main:m,echo:e,q:s.echo?a:'',mirror,mask,moves:s.moves+1}};
+}
+function move(l,s,a){return trace(l,s,a)?.state||null;}
+const world=c=>c?.o.map(n=>c.faces[n])||[];
+function validState(l,s){
+  return !!s&&Number.isInteger(s.moves)&&Number.isSafeInteger(s.moves)&&s.moves>=0&&typeof s.mask==='bigint'&&s.mask>=0n&&
+    (s.mask&l.all)===s.mask&&typeof s.mirror==='boolean'&&(!s.q||Object.hasOwn(DIR,s.q))&&
+    [s.main,...(l.echoStart?[s.echo]:[])].every(c=>c&&Number.isInteger(c.x)&&Number.isInteger(c.y)&&tile(l,c.x,c.y)!=='#'&&
+      Array.isArray(c.o)&&c.o.length===6&&new Set(c.o).size===6&&c.o.every(n=>Number.isInteger(n)&&n>=0&&n<=5)&&
+      Array.isArray(c.faces)&&c.faces.length===6&&c.faces.every(n=>Number.isInteger(n)&&n>=0&&n<=4))&&
+    (!!s.echo===!!l.echoStart);
+}
+globalThis.EchoEngine=Object.freeze({DIR,prepare,initial,written:target,roll,tile,trace,move,won,world,validAction,validState,effectiveEcho});
+})();
+
+</script>
+
+<script>
+/* 迟一拍 / player layouts only */
+;globalThis.EchoChapters=Object.freeze(["听拍","错肩","连印","镜拍","窄门","递墨","叠版","合拍"]);
+;globalThis.EchoLevels=Object.freeze([
+  {"id":"wait-wall","title":"借半拍","subtitle":"双印试机","intro":"实印立刻翻，回声复写上一拍。两枚印石已经各带一面朱红。","w":3,"h":3,"exit":[1,0],"startInk":[0,0,0,1,0,0],"echoInk":[1,0,0,0,0,0],"start":[0,0],"echoStart":[0,2],"tiles":[".","T1","#","#","#","#",".",".","T1"],"chapter":1,"legacyId":1},
+  {"id":"echo-orig-1-01","chapter":1,"title":"试纸","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":3,"start":[2,1],"echoStart":[6,0],"exit":[0,2],"echoExit":[4,1],"tiles":["#","#","#","#","#","T1",".",".","T1",".","#",".",".","#",".","#","#","#",".","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-1-02","chapter":1,"title":"回音","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":7,"start":[1,0],"echoStart":[0,5],"tiles":[".",".","#","T1","#","#",".",".","#","#",".",".","#","#","#",".","P1",".","#","T1","."],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-03","chapter":1,"title":"虚拍","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":8,"start":[0,2],"echoStart":[2,7],"echoExit":[0,5],"tiles":["#",".","#","#",".",".",".",".","#","T1","#","#","#","#","#",".",".","#","#","T1",".","#",".","."],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-1-04","chapter":1,"title":"曲尺","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":6,"h":4,"start":[0,2],"echoStart":[4,2],"exit":[1,1],"echoExit":[4,1],"tiles":["#","#","#","#",".","#","#",".",".","#",".","#",".","T1","#","#",".","#","#","#","#","#","T2","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,2,0]},
+  {"id":"echo-orig-1-05","chapter":1,"title":"两端","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":5,"h":2,"start":[0,1],"echoStart":[4,1],"exit":[0,0],"echoExit":[4,0],"tiles":[".",".","#","T1",".",".","T1","#","P1","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-06","chapter":1,"title":"唱片","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":8,"h":4,"start":[3,1],"echoStart":[6,3],"exit":[0,0],"tiles":[".",".",".","T1","#","#","#","#","#","#","#",".","#","#",".","#","#","#","#",".","#","#",".",".","#","#","#","#","#","T1",".","."],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-1-07","chapter":1,"title":"留针","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":3,"start":[1,2],"echoStart":[4,0],"tiles":["#","#","#",".",".","T2",".","P1",".","#","#","#","#","#","T1",".","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,2,0,0]},
+  {"id":"echo-orig-1-08","chapter":1,"title":"对岸","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":4,"start":[1,2],"echoStart":[5,1],"echoExit":[5,3],"tiles":["#","#","#","#","#",".","#",".","T1","#","#","#",".","#","#",".",".",".","#",".","T1","#","#",".","#","#",".","."],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-1-09","chapter":1,"title":"窗角","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":8,"h":4,"start":[1,1],"echoStart":[6,2],"exit":[3,1],"echoExit":[5,1],"tiles":[".",".","#","#","#","#",".","#","T1",".",".",".","#",".",".",".","#",".","#","#","#","T2",".","#","#","#","#","#","#","#",".","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,2]},
+  {"id":"echo-orig-1-10","chapter":1,"title":"鸟阶","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":6,"start":[1,1],"echoStart":[0,5],"exit":[1,2],"echoExit":[3,4],"tiles":["#","#",".","#",".",".","T1","#","#",".",".","#","#","#","#","#","P1","T1",".",".",".",".","#","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-11","chapter":1,"title":"双线","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":6,"start":[2,1],"echoStart":[0,3],"tiles":["#","#","T1",".","#",".",".",".","#","#","#","#",".","P1",".","#","#","#",".","#","#","T1",".","#"],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-12","chapter":1,"title":"摇摆","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":5,"start":[1,0],"echoStart":[1,4],"exit":[1,1],"echoExit":[3,3],"tiles":["P1",".","#","#","T1",".","#","#","#","#","#","#","#",".",".",".","#",".","T1","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-1-13","chapter":1,"title":"折签","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":5,"h":7,"start":[1,1],"echoStart":[2,5],"exit":[1,0],"echoExit":[1,5],"tiles":[".",".","#","#","#","#",".","#","#","#","#","T1","#","#","#","#","#","#","#","#","#",".",".","#","#","#",".",".",".",".","#","T2","#","#","#"],"startInk":[0,0,0,0,1,0],"echoInk":[2,0,0,0,0,0]},
+  {"id":"echo-orig-1-14","chapter":1,"title":"星点","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":6,"start":[0,2],"echoStart":[1,4],"echoExit":[3,4],"tiles":[".","T1","#","#",".",".","#","#",".",".","#","#","#","#","#","#","#",".","T1",".","#","#","#","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-1-15","chapter":1,"title":"短注","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":6,"start":[0,1],"echoStart":[2,4],"exit":[1,1],"echoExit":[2,3],"tiles":["P1","T1",".",".",".","#","#","#","#","#",".",".",".",".",".","#",".","T1"],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0]},
+  {"id":"echo-orig-1-16","chapter":1,"title":"拨弦","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":3,"start":[0,1],"echoStart":[4,1],"exit":[0,2],"echoExit":[6,1],"tiles":["#","#","#","#",".",".","T1",".",".","#","#",".",".",".",".",".","T1","#",".","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-1-17","chapter":1,"title":"回合","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":6,"start":[1,1],"echoStart":[2,4],"exit":[0,0],"echoExit":[1,3],"tiles":[".","P1","#","T1",".","#","#","#","#","#",".","T1",".",".",".","#",".","."],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-1-18","chapter":1,"title":"隔墙","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":6,"start":[2,1],"echoStart":[1,4],"exit":[2,0],"echoExit":[2,4],"tiles":["T1",".",".","#",".",".",".",".","#","#","#","#","#",".",".",".",".","T1"],"startInk":[0,0,0,0,1,0],"echoInk":[0,1,0,0,0,0]},
+  {"id":"echo-orig-1-19","chapter":1,"title":"转辙","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":7,"start":[0,2],"echoStart":[2,5],"exit":[1,1],"echoExit":[1,6],"tiles":[".",".","#","#","T1",".","#","#",".",".","#","#","#","#","#","#","#",".",".","#","#",".",".","#","#",".","T2","."],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,2,0,0]},
+  {"id":"echo-orig-1-20","chapter":1,"title":"延迟","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":3,"start":[1,2],"echoStart":[5,0],"tiles":["P1",".","#","#",".",".",".","T1",".","#",".","T1","#","P1","#",".","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-21","chapter":1,"title":"点纸","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":3,"h":8,"start":[0,1],"echoStart":[1,7],"exit":[0,3],"echoExit":[2,7],"tiles":[".",".","#",".",".","#","#",".","#",".","T1","#","#","#","#","#","#",".","#","T2",".",".",".","."],"startInk":[1,0,0,0,0,0],"echoInk":[0,2,0,0,0,0]},
+  {"id":"echo-orig-1-22","chapter":1,"title":"侧刻","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":7,"h":5,"start":[1,2],"echoStart":[6,0],"exit":[0,2],"echoExit":[5,0],"tiles":["#","#","#",".",".",".",".","#",".","#","#","T2","#","P2",".",".","#","#","#","#","#","P1","T1","#","#","#","#","#","#",".","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-1-24","chapter":1,"title":"回波","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":4,"h":9,"start":[2,3],"echoStart":[2,7],"echoExit":[0,7],"tiles":["#","T1","#","#","#",".",".","#","#","#",".","#","#","#",".",".","#","#",".","#","#","#","#","#","#","#",".","#",".",".",".","#","#",".","T2","#"],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,2]},
+  {"id":"echo-orig-1-25","chapter":1,"title":"先声","subtitle":"迟拍印样","intro":"回声复写上一拍的方向。分别完成两边的印记。","w":2,"h":7,"start":[0,2],"echoStart":[1,4],"exit":[0,0],"tiles":[".",".",".","#",".","T1","#","#","#",".",".","T2","P2","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"single-track","title":"同轨错车","subtitle":"留白道","intro":"两枚印石共用一条道，叠在同格也不会相撞。两种墨都要盖，回声还要停在自己的旗位。","w":6,"h":1,"tiles":["T2",".","!",".",".","T1"],"start":[3,0],"echoStart":[4,0],"exit":[5,0],"echoExit":[1,0],"startInk":[1,0,0,0,0,1],"echoInk":[0,2,0,0,0,0],"chapter":2,"legacyId":2},
+  {"id":"echo-orig-2-01","chapter":2,"title":"两岸","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":3,"h":8,"start":[0,3],"echoStart":[0,7],"exit":[1,0],"tiles":[".",".","#","#",".","#","#","T1","#",".",".","#","P1","#","#","!","#","#","T1","#","#",".",".","."],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-2-02","chapter":2,"title":"墨痕","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":4,"h":8,"start":[1,2],"echoStart":[1,4],"exit":[1,1],"echoExit":[0,7],"tiles":["#","T1","#","#","#",".","#","#","#",".",".","P1","#","!","#","#","#",".","#","#","#",".","#","#","T1",".","#","#",".","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-2-03","chapter":2,"title":"缝隙","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":7,"h":7,"start":[1,3],"echoStart":[5,2],"exit":[2,3],"tiles":["#","#","#","#","#","#",".","#","#","#","#","#","T1",".","#","#","#","#","#",".","#","#",".",".","!",".",".","#",".",".","T1","#","#","#","#",".","#","#","#","#","#","#","P1","#","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-2-04","chapter":2,"title":"错格","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":4,"h":6,"start":[1,1],"echoStart":[3,5],"exit":[0,1],"echoExit":[2,3],"tiles":["P1","T1","!","#",".",".","#","#","#","#","#","#","#",".",".","#","#","#",".","P2","#","#","T2","."],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-05","chapter":2,"title":"断岩","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":6,"h":4,"start":[1,2],"echoStart":[5,1],"exit":[2,2],"echoExit":[4,0],"tiles":["#","#","#","#",".","!","T1",".","#","#","T2",".","P1",".",".","#","#","#",".","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,2]},
+  {"id":"echo-orig-2-06","chapter":2,"title":"晨潮","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":3,"h":7,"start":[0,1],"echoStart":[0,4],"tiles":[".","#","P1",".","T1",".",".","#","#","!","#","#",".","#","#",".","#","#",".","T1","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-2-07","chapter":2,"title":"寒线","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":8,"h":3,"start":[1,0],"echoStart":[7,2],"echoExit":[5,0],"tiles":["#",".","T1","!",".",".","#","#",".",".",".","#","#",".","T1",".","#","#","#","#","#","#","#","."],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-2-08","chapter":2,"title":"抄近","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":7,"h":4,"start":[1,3],"echoStart":[5,2],"exit":[1,2],"echoExit":[4,1],"tiles":["#","#","#","#","#",".",".",".","T1","#",".",".","T1","P1",".",".","#","#","#",".","#",".",".","#","#","#","#","#"],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"one-face","title":"一面两印","subtitle":"单印试版","intro":"本卷只有一枚印石，只有一面带色。带斜线的负片用互补色显影，同时把接触面的墨换成该印的颜色。","w":5,"h":3,"startInk":[1,0,0,0,0,0],"start":[3,1],"tiles":[".",".","#","#","#",".","T1","N2",".",".","#","#","T2",".","."],"chapter":2,"legacyId":4},
+  {"id":"echo-orig-2-09","chapter":2,"title":"桥头","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":6,"h":4,"start":[2,1],"echoStart":[5,1],"exit":[2,2],"echoExit":[4,2],"tiles":[".","#","#","#","#","#","P1","T1",".","#","#",".","#","#",".","!",".","T1","#","#","#","#",".","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-2-11","chapter":2,"title":"隔帘","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":8,"h":5,"start":[0,3],"echoStart":[7,2],"exit":[1,3],"echoExit":[5,0],"tiles":["#","#","#","#","#",".",".","#","#",".",".","T1","!",".",".","#","#",".","#","#","#","#","T1",".",".",".","#","#","#","#","#",".",".","#","#","#","#","#","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-2-12","chapter":2,"title":"长堤","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":7,"h":3,"start":[2,2],"echoStart":[4,2],"exit":[0,0],"echoExit":[6,1],"tiles":[".",".","#","#","#","#","#","#","T1",".","#","#","#",".","#","#",".","!",".","P1","T1"],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-13","chapter":2,"title":"随影","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":8,"h":4,"start":[2,2],"echoStart":[6,3],"exit":[0,2],"tiles":["#","#","#",".","#","#","#","#","#","#","#","T1","#","#","#","#",".","P1",".",".","!","T1","#","#","#","#","#","#","#",".",".","P1"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-15","chapter":2,"title":"空床","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":6,"h":5,"start":[0,2],"echoStart":[5,1],"exit":[0,3],"echoExit":[3,2],"tiles":["#","#","#","#","#","T1","#","#","#","#","#",".",".",".","!",".","P1",".",".","#","#",".",".","#","T1","#","#","#","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-16","chapter":2,"title":"跳墨","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":4,"h":7,"start":[1,2],"echoStart":[2,6],"exit":[3,1],"echoExit":[1,6],"tiles":["#","#","#",".","#","#","T1",".","#",".","P1","#","#","#","!","#","#","#",".","#","#","#","T1","#",".",".",".","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-2-17","chapter":2,"title":"月台","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":7,"h":3,"start":[2,1],"echoStart":[5,2],"exit":[0,0],"echoExit":[4,1],"tiles":[".","#","#","#","#","#",".",".","T1",".","!",".","T1","P1","#","#","#","#","#",".","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-18","chapter":2,"title":"窄沿","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":4,"h":6,"start":[2,0],"echoStart":[3,4],"echoExit":[2,4],"tiles":[".",".",".","#","#","#","T1","#","#","#",".","#","#","#","!","#","#","#",".",".","#","#","P1","T1"],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-19","chapter":2,"title":"白岛","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":3,"h":8,"start":[1,0],"echoStart":[1,6],"echoExit":[0,6],"tiles":["#",".",".","#","#",".","#","#",".","#","#","T1","#","#","P1","#","#","!",".",".",".","T1","#","P1"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-21","chapter":2,"title":"倒窗","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":8,"h":3,"start":[0,2],"echoStart":[5,0],"exit":[2,2],"echoExit":[5,1],"tiles":["#","#","#","#",".",".","#","#","P1","#","T1","#",".",".","T2",".",".","W",".","#","#","#","#","P2"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-2-22","chapter":2,"title":"缓冲","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":4,"h":7,"start":[2,0],"echoStart":[2,5],"exit":[1,2],"echoExit":[3,5],"tiles":["#","#",".","#","#","#","T1","#","#",".","!","#","#","#","#","#","P1","T1",".",".","#","#",".",".","#","#","#","."],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"split-beat","title":"错肩","subtitle":"空转的一拍","intro":"两枚普通印不必同拍。印完后两颗方块仍要各自回到出口，走掉的一拍不会追上来。","w":7,"h":3,"start":[0,1],"echoStart":[4,0],"exit":[1,2],"echoExit":[6,0],"tiles":["T1",".","#","#",".",".",".",".","#",".","#","T2","#","P2",".",".","P1","#","#","#","."],"chapter":2,"legacyId":5},
+  {"id":"echo-orig-2-23","chapter":2,"title":"脚印","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":5,"h":7,"start":[0,1],"echoStart":[2,4],"exit":[4,1],"echoExit":[3,3],"tiles":["#","W",".",".","#",".","P1","#","T1",".","#","#","#","#","#","#","#",".",".","#","#","#",".",".","#","#",".",".","#","#","#","T2","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,2,0]},
+  {"id":"echo-orig-2-24","chapter":2,"title":"分流","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":5,"h":6,"start":[0,1],"echoStart":[3,4],"exit":[3,2],"echoExit":[2,5],"tiles":["#","#","#","T1",".",".","P1",".",".","#","#","#","#",".","#","#","#","#","!","#","#","#",".",".","#","#","#",".","T1","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-2-25","chapter":2,"title":"背影","subtitle":"错层印样","intro":"两枚印石不互相挡路。留白只让空白的底面通过。","w":6,"h":4,"start":[0,2],"echoStart":[4,0],"echoExit":[5,2],"tiles":["#","#","#","#",".","#",".","#","#","#","T1",".",".","T1",".","!",".",".",".","#","#","#","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[1,0,0,0,0,0]},
+  {"id":"two-hands","title":"掐拍","subtitle":"半印与半印","intro":"双印各有半边。必须同拍落在两枚双印上，且两块底色都对，才会一起盖好。","w":4,"h":4,"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,1,0,0],"start":[1,0],"exit":[2,1],"echoStart":[1,3],"echoExit":[3,3],"tiles":["#",".","#","#","#","D1",".","#","#","#","#","#","#",".","D1","."],"chapter":3,"legacyId":3},
+  {"id":"echo-orig-3-01","chapter":3,"title":"铃合","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":4,"start":[0,0],"echoStart":[4,0],"exit":[0,1],"echoExit":[3,2],"tiles":[".","#","#","#",".",".",".","#","P2","D2","D1",".","#",".",".",".","#","#","#","#"],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-02","chapter":3,"title":"夜奏","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":7,"start":[1,2],"echoStart":[1,6],"exit":[2,2],"echoExit":[2,4],"tiles":["#","#",".","#","#","D1",".",".",".",".",".",".","#","#","#","#","#","P1",".","#","#",".","D1","#","#",".","#","#"],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-03","chapter":3,"title":"小节","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":6,"h":3,"start":[2,1],"echoStart":[4,1],"exit":[0,2],"echoExit":[5,1],"tiles":["#","#",".","#","#","D1",".","D1",".","#",".",".",".",".","#","#",".","#"],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-3-04","chapter":3,"title":"波纹","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":3,"h":8,"start":[0,4],"echoStart":[2,6],"exit":[0,3],"tiles":["#",".","#","#","D1","#","#",".","#",".",".","#",".","#","#","#","#","#",".","P1",".","#",".","D1"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-05","chapter":3,"title":"隔声","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":5,"start":[1,1],"echoStart":[0,3],"exit":[1,0],"tiles":["#",".",".","D1","#",".",".",".","#","#","#","#",".",".","D1",".",".","#",".","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-3-06","chapter":3,"title":"两响","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":6,"start":[2,1],"echoStart":[3,4],"echoExit":[0,3],"tiles":["#","#","D1","#","#",".",".",".","#","#","#","#",".","#","#","#","P1","D1",".",".",".",".","#","#"],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-09","chapter":3,"title":"飞票","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":6,"start":[1,1],"echoStart":[1,4],"exit":[3,1],"echoExit":[0,4],"tiles":["#","#","#","D1",".","#",".",".",".","P1","#","#","#","#","#",".",".","D1","#","#",".",".","#","#","#",".",".",".","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-3-10","chapter":3,"title":"偶对","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":5,"start":[1,3],"echoStart":[4,2],"tiles":["#","#","#",".","#",".","#","#",".","P1",".","D1","#","D1",".",".",".","#",".","#",".",".","#","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-11","chapter":3,"title":"暗拍","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":10,"start":[1,4],"echoStart":[2,7],"exit":[1,2],"echoExit":[2,8],"tiles":[".","#","#","#",".","#","#","#",".",".","#","#","#",".","#","#","#",".",".","D1","#","#","#","#","#",".","D1","#","#",".",".","#","#",".",".","#","#","#",".","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-3-12","chapter":3,"title":"收卷","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":7,"h":5,"start":[1,1],"echoStart":[4,0],"exit":[0,1],"tiles":["#","#","#","D2",".",".",".",".",".","#","P2",".","#","#",".","#","#",".","#","#","#",".",".","#","#","#","#","#","P1","D1","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-13","chapter":3,"title":"交响","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":3,"h":7,"start":[1,1],"echoStart":[0,6],"exit":[2,2],"echoExit":[1,4],"tiles":[".","D1",".",".",".",".","#","#",".","#","#","#","P1",".","#",".","D1","#",".","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-14","chapter":3,"title":"余音","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":4,"start":[1,2],"echoStart":[3,0],"exit":[1,3],"tiles":[".","D1","#",".",".","P1",".","#","D1","P1","#",".","#",".","#","#",".","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-15","chapter":3,"title":"斜章","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":3,"h":11,"start":[1,4],"echoStart":[2,7],"echoExit":[0,10],"tiles":["#",".","#","#","P1",".","#","D1",".","#",".","#","#",".","#","#","#","#","#","#",".","#","#",".","#",".",".",".","D2","#",".",".","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,2,0,0,0]},
+  {"id":"echo-orig-3-16","chapter":3,"title":"共笔","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":7,"h":4,"start":[0,2],"echoStart":[5,3],"exit":[1,0],"echoExit":[6,2],"tiles":["D1",".","#","#","#","#","#",".","P1","#","#","#",".","#",".","#","#","D1",".",".",".","#","#","#",".",".",".","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-3-17","chapter":3,"title":"轮唱","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":6,"h":7,"start":[2,2],"echoStart":[0,5],"exit":[1,2],"tiles":["#","#","#","#",".",".","#","#",".",".","D1",".","#",".",".","#","#","#","#","#","#","#","#","#","#","#","D1","#","#","#",".",".",".","#","#","#",".",".",".","#","#","#"],"startInk":[0,0,0,0,0,1],"echoInk":[1,0,0,0,0,0]},
+  {"id":"echo-orig-3-18","chapter":3,"title":"余弦","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":9,"start":[0,0],"echoStart":[3,8],"echoExit":[4,8],"tiles":[".","#","#","#","#",".",".","#","#","#",".",".","#","#","#",".","D1","#","#","#","#","#","#","#","#","#",".","#","#","#","#",".","D1","#","#","#",".",".",".","#","#","#","#",".","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-3-19","chapter":3,"title":"入谱","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":6,"h":4,"start":[2,2],"echoStart":[4,0],"exit":[2,3],"echoExit":[4,2],"tiles":["#","#",".","#",".","#","#",".",".","#",".","D1","#",".",".","#",".",".","D1",".",".","#","#","#"],"startInk":[0,0,0,0,1,0],"echoInk":[1,0,0,0,0,0]},
+  {"id":"echo-orig-3-20","chapter":3,"title":"同落","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":11,"h":3,"start":[3,0],"echoStart":[7,1],"exit":[2,0],"echoExit":[10,2],"tiles":["D1",".",".",".",".","#","#","#","#","#","#",".","#","#","#","#","#","D2",".",".",".","P2","#","#","#","#","#","#","#","#","#","#","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-3-21","chapter":3,"title":"并弦","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":9,"start":[3,0],"echoStart":[1,6],"exit":[1,2],"echoExit":[2,6],"tiles":["#","#","#",".","#","#",".",".",".",".",".","#","D1","#","#","#","#","#","#","#","#",".","#","#","#",".",".","#","#",".",".",".","#","#","D2","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,2,0,0,0,0]},
+  {"id":"echo-orig-3-22","chapter":3,"title":"混声","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":7,"start":[0,1],"echoStart":[2,5],"exit":[1,2],"echoExit":[3,5],"tiles":["D1",".","#","#","#",".","P1","#","#","#","#",".","#","#","#","#","#","#","#","#","#","#","#","#",".","#",".",".",".",".","#","#",".",".","D1"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-3-23","chapter":3,"title":"双鸾","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":8,"h":4,"start":[2,1],"echoStart":[7,2],"exit":[0,1],"echoExit":[7,1],"tiles":[".","#","#","#","#","#","#",".",".",".",".","D1","#","#","#",".","#",".",".","#","#","#",".",".","#","#","#","#","#","D2",".","#"],"startInk":[0,0,1,0,0,0],"echoInk":[2,0,0,0,0,0]},
+  {"id":"echo-orig-3-24","chapter":3,"title":"骈印","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":5,"h":7,"start":[2,1],"echoStart":[3,6],"echoExit":[4,6],"tiles":["#","#",".",".","#","#",".",".",".","#","#",".","#","#","#","D1",".","#","#","#","#","#","#","#","#","#",".","D2","#","#","#",".",".",".","."],"startInk":[0,0,0,0,1,0],"echoInk":[2,0,0,0,0,0]},
+  {"id":"counterpoint","title":"回声合印","subtitle":"同一拍，两种走法","intro":"左右印阶各需从墨池借色。触到合印不等于盖印，两枚印必须同拍落色。","w":7,"h":3,"start":[0,0],"echoStart":[6,1],"exit":[2,2],"echoExit":[6,0],"tiles":[".","P1",".","#","P1",".",".","#","#",".","#",".","#",".","#","D1",".","#","#",".","D1"],"chapter":3,"legacyId":6},
+  {"id":"echo-orig-3-25","chapter":3,"title":"复奏","subtitle":"双印印样","intro":"双印必须同拍带正确底色落下。","w":4,"h":9,"start":[2,0],"echoStart":[0,7],"exit":[3,3],"echoExit":[1,8],"tiles":["#","#",".","#","#","#",".","#","#","#",".","D1",".",".",".",".","#","#","#","#","D1","#","#","#",".",".","P1","#",".",".","#","#","#",".","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-01","chapter":4,"title":"镜框","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":3,"h":7,"start":[2,0],"echoStart":[0,5],"exit":[2,3],"echoExit":[2,5],"tiles":["#","#",".","#","#","M","#",".","P1","#","D1",".","#","#","#",".",".",".","D1","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,1,0]},
+  {"id":"echo-orig-4-02","chapter":4,"title":"照壁","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":5,"h":6,"start":[4,1],"echoStart":[1,4],"exit":[3,1],"echoExit":[3,3],"tiles":["#","M",".","#","#","#","D1",".",".",".","#","#","#","#","#","#","#",".",".","#",".",".","D1","P1","#",".","#","#","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-03","chapter":4,"title":"映潮","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":5,"h":4,"start":[1,1],"echoStart":[3,1],"exit":[1,3],"tiles":["M","D1","#","#","#","P1",".","#",".",".","#",".","#","D2",".","#",".","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,2,0,0,0,0]},
+  {"id":"echo-orig-4-04","chapter":4,"title":"昼夜","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":5,"h":4,"start":[0,1],"echoStart":[4,1],"exit":[1,0],"echoExit":[3,3],"tiles":["#",".","#","#",".",".","P1","#","D1",".","D1","M","#",".",".","#","#","#",".","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0]},
+  {"id":"echo-orig-4-05","chapter":4,"title":"镜巷","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":8,"h":4,"start":[1,2],"echoStart":[6,0],"exit":[0,2],"echoExit":[7,0],"tiles":["#","#","#","#",".","D1",".",".","D1","#","#","#",".",".","#","#",".",".",".","#","#","#","#","#",".","M","#","#","#","#","#","#"],"startInk":[0,0,0,1,0,0],"echoInk":[1,0,0,0,0,0]},
+  {"id":"echo-orig-4-06","chapter":4,"title":"反针","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":9,"h":4,"start":[3,2],"echoStart":[7,0],"exit":[1,1],"echoExit":[6,1],"tiles":["#","#","#","#","#",".",".",".",".","M",".",".","#","#","#",".",".","D1","D1","#","P1",".","#","#","#","#","#",".","#","#","#","#","#","#","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-4-08","chapter":4,"title":"余晖","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":3,"h":8,"start":[1,0],"echoStart":[1,4],"exit":[1,2],"tiles":["#",".","D1","#",".","#","M",".","#","#","#","#","#",".","#","#",".","#",".","D1","#",".","P1","#"],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-09","chapter":4,"title":"换位","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":4,"h":7,"start":[0,0],"echoStart":[3,6],"exit":[3,2],"echoExit":[1,4],"tiles":[".","#","#","#","D1",".","M",".",".","P1","#",".","#","#","#","#","#",".",".",".","#","#","#","D1","#","#","#","."],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-4-10","chapter":4,"title":"西窗","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":6,"h":5,"start":[2,2],"echoStart":[4,1],"exit":[2,1],"echoExit":[5,2],"tiles":["#","#","#","#","#","P1","#","#",".","#",".",".","#","M",".","#",".",".","#",".","#","#","#","T1","T1",".","#","#","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-11","chapter":4,"title":"返照","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":4,"h":9,"start":[0,1],"echoStart":[3,7],"echoExit":[2,5],"tiles":[".",".",".","#",".","#","M",".","#","#","#",".","#","#","#","T1","#","#","#","#","T2",".",".","#","#","#",".","#","#","#",".",".","#","#","P2","."],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-12","chapter":4,"title":"明暗","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":7,"h":3,"start":[2,1],"echoStart":[6,1],"exit":[1,0],"echoExit":[4,1],"tiles":["D1",".","M","#","#","#","#","#",".",".","#",".",".",".","#","P1","#","#","P1","#","D1"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-13","chapter":4,"title":"镜井","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":6,"h":5,"start":[0,0],"echoStart":[5,2],"exit":[1,0],"echoExit":[4,4],"tiles":[".",".","M","#","#","#",".","#","#","#","#",".","D1","#","#","#","P2",".","#","#","#","#",".","D2","#","#","#","#",".","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-14","chapter":4,"title":"波折","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":8,"h":4,"start":[1,0],"echoStart":[7,2],"exit":[0,0],"echoExit":[7,3],"tiles":[".",".",".","#","#","#","#","#",".","M","D1","#","#",".","#","#","#","#","#","#",".",".","D1",".","#","#","#","#","#","#",".","."],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,1]},
+  {"id":"echo-orig-4-15","chapter":4,"title":"水镜","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":4,"h":5,"start":[1,0],"echoStart":[2,4],"exit":[0,1],"echoExit":[3,4],"tiles":["M",".","D1","#",".",".",".","#","#","#","#","#",".","P1",".","#","#","D1",".","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-16","chapter":4,"title":"双阙","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":4,"h":8,"start":[1,1],"echoStart":[0,6],"exit":[2,0],"echoExit":[0,7],"tiles":["#","P1",".",".","#",".","#","#","#",".","#","#","#","M","#","#","#","D1","#","#","#","#","#","#",".","D1","#","#",".","P1","#","#"],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-17","chapter":4,"title":"反拍","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":7,"h":5,"start":[1,2],"echoStart":[4,1],"exit":[1,3],"echoExit":[3,2],"tiles":["#","#","#","#","#","#",".","#",".","#",".",".",".","D2","#",".","#",".",".",".","#","#",".","#","#","#","#","#","M","D1","#","#","#","#","#"],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,2,0]},
+  {"id":"echo-orig-4-18","chapter":4,"title":"落镜","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":8,"h":5,"start":[1,1],"echoStart":[7,2],"exit":[2,3],"tiles":["#","#","#","#","#","#",".","#","D1",".","#","#","#",".",".","#","#",".","#","#","#",".",".",".","#",".",".","M","#","#",".","#","#","#","#","#","#","#","D2","#"],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,2,0]},
+  {"id":"echo-orig-4-19","chapter":4,"title":"曲面","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":9,"h":4,"start":[2,0],"echoStart":[5,2],"exit":[1,0],"echoExit":[6,1],"tiles":["D1",".",".","M","#","#",".","#","#","#",".","#","#","#",".",".","#","#","#","#","#","#","#",".",".","#","#","#","#","#","#","#","#","D2","P2","."],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-20","chapter":4,"title":"掩影","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":3,"h":8,"start":[2,2],"echoStart":[1,6],"exit":[1,3],"tiles":["#","D1",".","#","#",".","#","#",".","#",".",".","#","M","#","#","#","#","P1",".","#","D1",".","."],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-21","chapter":4,"title":"夜镜","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":5,"h":3,"start":[1,1],"echoStart":[3,1],"exit":[1,2],"echoExit":[4,2],"tiles":["M",".","#",".","#","D1",".","#",".",".","#",".","#","D2","."],"startInk":[0,0,1,0,0,0],"echoInk":[0,2,0,0,0,0]},
+  {"id":"shutter","title":"掩镜","subtitle":"照见上一拍","intro":"本印每次落在铜镜上就切换镜态。从下一拍开始，回声执行反向或原向。双印仍需同拍。","w":7,"h":3,"start":[1,1],"echoStart":[6,1],"exit":[1,0],"echoExit":[5,0],"tiles":["#",".","#","#",".",".","#",".",".","M","#",".",".",".","D1","#","P1","#","D1","#","P1"],"chapter":4,"legacyId":7},
+  {"id":"echo-orig-4-22","chapter":4,"title":"镜潮","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":9,"h":4,"start":[1,1],"echoStart":[7,1],"exit":[0,2],"echoExit":[8,1],"tiles":["#","#","#","#","#",".",".",".",".","#",".",".",".","#","D1","#",".",".",".","D1","M",".","#","#","#","#","#",".","#","#","#","#","#","#","#","#"],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,1,0,0,0]},
+  {"id":"echo-orig-4-23","chapter":4,"title":"飞光","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":8,"h":5,"start":[2,0],"echoStart":[5,0],"exit":[0,3],"echoExit":[4,1],"tiles":["#","#",".","#","#",".",".",".","#",".","D1","#",".",".",".","D1","#",".","#","#","#","#","#","#",".","M","#","#","#","#","#","#",".","#","#","#","#","#","#","#"],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,1,0,0]},
+  {"id":"echo-orig-4-24","chapter":4,"title":"镜河","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":7,"h":3,"start":[0,1],"echoStart":[4,1],"exit":[1,1],"echoExit":[6,1],"tiles":["M","D1","#","#","#","#","#",".",".","#",".",".",".",".","#","#","#","D1",".","#","P1"],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"echo-orig-4-25","chapter":4,"title":"镜门","subtitle":"镜印印样","intro":"本印落上镜印后，回声从下一拍切换方向。","w":5,"h":7,"start":[2,1],"echoStart":[3,6],"exit":[1,0],"echoExit":[3,5],"tiles":[".",".","#","#","#",".","M",".","#","#","#","#","D1","#","#","#","#",".","#","#","#","#","#","#","#","#","P1","D1",".",".","#","#","#",".","."],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0]},
+  {"id":"atelier-new-o-226","chapter":5,"title":"回廊让路","subtitle":"侧室与主廊","intro":"普通纸格可以叠放；窄门同时只容一枚印石。","w":5,"h":4,"tiles":[".",".",".",".","#",".",".","O",".",".",".","#","#",".",".","#","#","#",".","."],"start":[4,1],"echoStart":[4,2],"exit":[3,3],"echoExit":[1,0]},
+  {"id":"plate-5-120676","chapter":5,"title":"门沿","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":2,"start":[4,0],"echoStart":[4,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[5,1],"echoExit":[1,0],"tiles":[".",".",".","O",".",".",".","#",".",".",".",".",".","."]},
+  {"id":"atelier-o-488","chapter":5,"title":"交换不得","subtitle":"窄门机关","intro":"普通纸格可以叠放；窄门同时只容一枚印石。","w":4,"h":4,"tiles":[".",".","#","#",".",".",".","#","#","O",".",".","#","#",".","."],"start":[2,2],"echoStart":[0,0],"exit":[1,0],"echoExit":[2,1]},
+  {"id":"atelier-new-o-215","chapter":5,"title":"扣廊","subtitle":"侧室与主廊","intro":"普通纸格可以叠放；窄门同时只容一枚印石。","w":4,"h":4,"tiles":[".",".",".","#",".",".",".",".","#","#",".","O","#","#",".","."],"start":[0,0],"echoStart":[0,1],"exit":[3,3],"echoExit":[1,0]},
+  {"id":"plate-5-107139","chapter":5,"title":"回廊","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":3,"h":5,"start":[2,4],"echoStart":[1,0],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,1],"echoExit":[0,4],"tiles":["#",".","#",".","O",".",".",".",".",".",".",".",".",".","."]},
+  {"id":"plate-5-108619","chapter":5,"title":"细口","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":3,"start":[2,0],"echoStart":[1,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,1,0,0],"exit":[1,2],"echoExit":[2,1],"tiles":["#","#",".","O","#",".",".","D1",".",".","D1","#"]},
+  {"id":"plate-5-113081","chapter":5,"title":"栏口","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":5,"h":4,"start":[0,0],"echoStart":[3,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,0],"echoExit":[1,3],"tiles":[".",".",".","#","#",".","!",".",".",".",".",".",".","O",".","#",".","#",".","#"]},
+  {"id":"plate-5-103684","chapter":5,"title":"风门","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":4,"start":[0,2],"echoStart":[2,3],"startInk":[0,0,1,0,0,0],"echoInk":[1,0,0,0,0,0],"exit":[1,3],"echoExit":[3,3],"tiles":["#","D1","#","#","#","D1","#","#",".","O",".","#","#",".",".","."]},
+  {"id":"plate-5-128499","chapter":5,"title":"门闩","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":4,"start":[1,0],"echoStart":[2,3],"startInk":[0,0,0,1,0,0],"echoInk":[0,1,0,0,0,0],"exit":[2,1],"echoExit":[2,2],"tiles":[".",".","#","#","O","D1",".","D1","#","#",".","#","#","#",".","#"]},
+  {"id":"plate-5-109676","chapter":5,"title":"横槛","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":3,"start":[2,1],"echoStart":[3,2],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,1],"exit":[1,0],"echoExit":[0,0],"tiles":[".",".","#","#","#","D1",".","#","D1","O",".","."]},
+  {"id":"plate-5-122413","chapter":5,"title":"不让","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":6,"h":3,"start":[4,1],"echoStart":[0,2],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,1,0,0],"exit":[3,2],"echoExit":[5,0],"tiles":["#","#","#","#","#",".","#","D1","#","#",".","O",".","D1",".",".",".","."]},
+  {"id":"plate-5-103341","chapter":5,"title":"垒岸","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":6,"h":4,"start":[5,3],"echoStart":[4,3],"startInk":[1,0,0,0,0,0],"echoInk":[1,0,0,0,0,0],"exit":[2,2],"echoExit":[5,2],"tiles":["#",".","#","#","#","#",".","O","#","#","#","#",".",".",".",".","#",".","D1","#","D1",".",".","."]},
+  {"id":"plate-5-117890","chapter":5,"title":"半楔","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":5,"h":3,"start":[1,0],"echoStart":[3,0],"startInk":[0,0,1,0,0,0],"echoInk":[1,0,0,0,0,0],"exit":[3,2],"echoExit":[1,2],"tiles":["O",".",".",".",".",".",".","#","D1","#","#",".","D1",".","."]},
+  {"id":"plate-5-116194","chapter":5,"title":"双檐","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":3,"h":4,"start":[1,0],"echoStart":[2,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,1,0,0],"exit":[1,3],"echoExit":[0,1],"tiles":["#",".","D1",".","#","D1","!","O",".","#",".","."]},
+  {"id":"plate-5-124802","chapter":5,"title":"裂门","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":3,"start":[1,1],"echoStart":[5,2],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,1],"exit":[3,1],"echoExit":[6,0],"tiles":["D1","#","#","#","#","#",".","D1",".",".",".",".","O",".",".","#","#","#","#",".","."]},
+  {"id":"plate-5-122604","chapter":5,"title":"门栓","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":4,"start":[5,3],"echoStart":[1,1],"startInk":[0,1,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[0,2],"echoExit":[4,2],"tiles":["#",".","#","#","#","#","#","#",".","D1","#","#","#","#",".","O",".","D1",".",".",".","#","#","#","#","#",".","#"]},
+  {"id":"plate-5-1245","chapter":5,"title":"闸桥","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":5,"h":2,"start":[3,0],"echoStart":[4,0],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,2],"exit":[0,1],"echoExit":[1,0],"tiles":["O",".","D2",".",".",".",".","#","#","D1"]},
+  {"id":"plate-5-106536","chapter":5,"title":"沿脊","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":5,"h":3,"start":[0,0],"echoStart":[1,1],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,1,0,0],"exit":[0,1],"echoExit":[1,0],"tiles":[".",".","#","#","#",".",".",".","#","D1","#","#",".","D1","O"]},
+  {"id":"plate-5-115587","chapter":5,"title":"脚灯","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":6,"h":3,"start":[2,1],"echoStart":[4,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[4,1],"echoExit":[2,2],"tiles":["#","#","#","#","#","D1","D1","#",".","#",".",".",".",".",".","O",".","."]},
+  {"id":"plate-5-122236","chapter":5,"title":"卧栏","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":5,"h":3,"start":[1,0],"echoStart":[1,1],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,1,0],"exit":[4,0],"echoExit":[0,0],"tiles":[".",".","D1","O",".","D1",".","#","#","#",".","#","#","#","#"]},
+  {"id":"plate-5-10654","chapter":5,"title":"隘道","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":3,"start":[0,1],"echoStart":[0,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,2,0,0,0],"exit":[3,2],"echoExit":[2,1],"tiles":["O",".","#","D1",".","#",".",".",".",".","D2","."]},
+  {"id":"plate-5-123437","chapter":5,"title":"纸栏","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":2,"start":[5,1],"echoStart":[2,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,1,0,0,0],"exit":[5,0],"echoExit":[4,1],"tiles":["#",".","#","#","#",".",".",".","O",".","D1",".",".","D1"]},
+  {"id":"plate-5-106169","chapter":5,"title":"风隙","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":4,"h":3,"start":[2,0],"echoStart":[1,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,1,0],"exit":[3,0],"echoExit":[1,0],"tiles":["#",".",".",".",".","D1","#","O",".",".","#","D1"]},
+  {"id":"plate-5-129522","chapter":5,"title":"回首","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":3,"start":[2,1],"echoStart":[2,0],"startInk":[0,0,0,0,1,0],"echoInk":[0,1,0,0,0,0],"exit":[4,2],"echoExit":[0,1],"tiles":["D1",".",".","#","#","#","#",".","#",".","O",".","#",".","#","#","#",".",".","D1","!"]},
+  {"id":"plate-5-127530","chapter":5,"title":"侧窗","subtitle":"窄门印样","intro":"窄门容不下两枚印石；普通纸格可以叠放。","w":7,"h":2,"start":[5,1],"echoStart":[2,1],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,1,0,0,0],"exit":[0,1],"echoExit":[4,1],"tiles":["D1",".","#","#","#","#",".",".","O",".",".",".",".","D1"]},
+  {"id":"plate-6-101878","chapter":6,"title":"接染","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":3,"h":4,"start":[0,2],"echoStart":[0,1],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,2],"echoExit":[0,3],"tiles":["#",".","#",".","X","A1",".","B1",".",".",".","#"]},
+  {"id":"plate-6-109321","chapter":6,"title":"递色","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":3,"start":[4,2],"echoStart":[0,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0],"exit":[3,2],"tiles":["B1","#","#",".","#",".",".",".",".",".","X",".","A1",".","."]},
+  {"id":"plate-6-119261","chapter":6,"title":"背墨","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":3,"h":5,"start":[2,4],"echoStart":[2,3],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[2,0],"tiles":[".",".",".","#",".","X","#","T1","B1","#",".",".","#","#","."]},
+  {"id":"plate-6-122276","chapter":6,"title":"共池","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":4,"start":[1,3],"echoStart":[3,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[2,1],"tiles":["#",".","B1","X","T1",".",".",".","#",".",".",".","#",".",".","."]},
+  {"id":"plate-6-111426","chapter":6,"title":"分芳","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":6,"h":3,"start":[5,0],"echoStart":[5,1],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[4,2],"echoExit":[3,2],"tiles":["#","#","#","#","B1",".","#",".",".",".",".",".","T1",".",".",".",".","X"]},
+  {"id":"plate-6-102727","chapter":6,"title":"孤红","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":7,"h":3,"start":[3,0],"echoStart":[2,1],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[1,2],"tiles":["#","X",".",".",".","#",".",".","A1",".",".",".",".",".","#",".","#","#","#","B1","#"]},
+  {"id":"plate-6-124962","chapter":6,"title":"贴面","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":2,"start":[2,0],"echoStart":[3,1],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,1],"echoExit":[1,0],"tiles":[".",".",".","B1","#",".","T1","X",".","."]},
+  {"id":"plate-6-114464","chapter":6,"title":"漫染","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":4,"start":[4,3],"echoStart":[2,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[1,2],"echoExit":[1,1],"tiles":["T1","#","X","#","#",".",".",".","B1",".",".",".",".",".",".","#","#","#","#","."]},
+  {"id":"plate-6-104556","chapter":6,"title":"交笔","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":3,"start":[3,0],"echoStart":[3,2],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[4,0],"echoExit":[4,1],"tiles":[".","A1",".",".",".",".",".",".",".",".","B1","#","X",".","#"]},
+  {"id":"plate-6-110507","chapter":6,"title":"冷墨","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":3,"start":[3,2],"echoStart":[1,0],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,1,0],"exit":[2,0],"echoExit":[2,1],"tiles":["X",".",".",".",".","B1",".","T1","A1","#","#","."]},
+  {"id":"plate-6-120414","chapter":6,"title":"传盏","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":6,"h":2,"start":[0,0],"echoStart":[4,0],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[3,0],"echoExit":[5,1],"tiles":[".",".",".",".",".",".","#","#","B1","A1","X","."]},
+  {"id":"plate-6-101212","chapter":6,"title":"印链","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":4,"start":[2,2],"echoStart":[4,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,2],"tiles":["#","#","#","#","A1","#","#","#","#",".","#",".",".",".",".","B1",".",".","X","T1"]},
+  {"id":"plate-6-119027","chapter":6,"title":"色蜒","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":4,"start":[0,2],"echoStart":[0,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[2,0],"tiles":["B1","#",".","#",".",".","X","T1",".",".","#","#","#",".",".","#"]},
+  {"id":"atelier-x-165","chapter":6,"title":"横廊分工","subtitle":"触地递墨","intro":"两枚在递墨台同格、且至少一枚新落下时，才交换各自的底色。","w":5,"h":4,"tiles":["#","#","B1","#","#","#","#",".","#","#",".",".",".",".","A1","#",".",".","X","#"],"start":[0,2],"echoStart":[1,3],"exit":[2,1],"echoExit":[2,2],"startInk":[0,0,1,0,0,0]},
+  {"id":"plate-6-124223","chapter":6,"title":"归墨","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":3,"h":4,"start":[0,2],"echoStart":[0,0],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[2,1],"echoExit":[1,1],"tiles":[".","#","#","T1",".",".",".","X","A1","#","B1","."]},
+  {"id":"plate-6-116664","chapter":6,"title":"合池","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":4,"start":[1,0],"echoStart":[2,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[2,2],"tiles":[".",".","#","#",".","X",".",".","#","B1",".","T1","#","#","#","A1"]},
+  {"id":"plate-6-128575","chapter":6,"title":"借朱","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":3,"start":[2,0],"echoStart":[1,1],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,1],"echoExit":[0,0],"tiles":[".","X",".","A1",".",".",".","#","B1","#","#","#"]},
+  {"id":"plate-6-126035","chapter":6,"title":"往笔","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":6,"h":3,"start":[0,1],"echoStart":[1,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[2,1],"echoExit":[1,0],"tiles":["#",".","X",".",".","T1",".",".",".",".","B1","#",".",".",".","#","#","#"]},
+  {"id":"plate-6-121739","chapter":6,"title":"磨墨","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":6,"h":5,"start":[0,2],"echoStart":[0,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[4,4],"tiles":[".","#","#","#","#","#",".","#","#","#","#","#",".","B1","X","#","#","#",".","#",".",".",".",".","#","#","#",".",".","A1"]},
+  {"id":"plate-6-122667","chapter":6,"title":"桡影","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":7,"h":3,"start":[4,2],"echoStart":[3,0],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[2,0],"echoExit":[1,0],"tiles":[".",".",".",".","#","#","#","A1","#",".","X","#",".","B1","#","#",".",".",".",".","."]},
+  {"id":"plate-6-127722","chapter":6,"title":"探手","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":4,"start":[2,2],"echoStart":[1,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[1,3],"echoExit":[0,0],"tiles":[".","#","#","#",".",".","#","#","X",".",".","B1","A1",".",".","."]},
+  {"id":"plate-6-101181","chapter":6,"title":"调笔","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":4,"h":3,"start":[3,0],"echoStart":[2,0],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[1,2],"tiles":["#","T1",".",".","#",".","X",".","A1",".",".","B1"]},
+  {"id":"plate-6-108588","chapter":6,"title":"换毫","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":3,"start":[4,2],"echoStart":[0,0],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[3,2],"echoExit":[1,1],"tiles":[".","#","#","#","#","A1",".",".",".","B1",".",".","X",".","."]},
+  {"id":"plate-6-128698","chapter":6,"title":"双锋","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":4,"start":[0,2],"echoStart":[0,0],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[4,3],"echoExit":[3,3],"tiles":[".","#","#","#","#",".",".","#","#","#",".",".","#","#","B1","A1",".","X",".","."]},
+  {"id":"plate-6-111862","chapter":6,"title":"转朱","subtitle":"递墨印样","intro":"只会在递墨台换底色；专印只认自己的印石。","w":5,"h":3,"start":[3,1],"echoStart":[1,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[4,1],"echoExit":[4,2],"tiles":["#","#",".",".",".","B1","#",".",".",".","X",".","A1","T1","."]},
+  {"id":"plate-8-303442","chapter":7,"title":"织拍","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":7,"h":4,"start":[6,1],"echoStart":[2,1],"startInk":[0,0,0,0,1,1],"echoInk":[0,0,0,0,0,0],"exit":[0,3],"echoExit":[1,3],"tiles":["#","#","#","#","X","#","#","#","#",".","#",".",".",".",".","D1","D1",".",".",".",".",".",".","#",".",".","#","."]},
+  {"id":"plate-7-311992","chapter":7,"title":"合笔","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":6,"h":3,"start":[4,2],"echoStart":[1,0],"startInk":[0,1,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[5,2],"echoExit":[4,2],"tiles":[".",".","#","#","X","#",".",".",".",".",".",".",".",".","D1","D1",".","."]},
+  {"id":"plate-8-341174","chapter":7,"title":"窄舷","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":8,"h":4,"start":[7,1],"echoStart":[7,2],"startInk":[0,0,0,1,1,0],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[0,0],"tiles":[".","#","#","#","#","#","#",".","D1",".",".",".","X",".",".",".","D1","#","#","#","#","#","#",".","M","#","#","#","#","#","#","."]},
+  {"id":"plate-8-313958","chapter":7,"title":"交染","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":8,"h":6,"start":[0,0],"echoStart":[6,4],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,1,0,0,0],"exit":[0,1],"echoExit":[0,5],"tiles":[".","#","#","#","#","#",".",".",".","#","#","#","#","#","#",".","D1","#","#","#","#","#","#",".","D1","#","#","#","#","#","#",".",".","M","X",".",".",".",".",".",".","#","#","#","#","#","#","."]},
+  {"id":"plate-7-323272","chapter":7,"title":"接页","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":4,"h":5,"start":[3,2],"echoStart":[0,0],"startInk":[0,1,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,2],"echoExit":[2,3],"tiles":[".",".",".",".",".",".","D1","D1","#","#",".",".","#","#",".","#","#","#","X","#"]},
+  {"id":"atelier-new-ox-96","chapter":7,"title":"针眼交墨","subtitle":"窄门与递墨","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":4,"h":3,"tiles":[".",".","A1","O",".",".",".","X","#","B1",".","."],"start":[2,1],"echoStart":[2,2],"exit":[3,2],"echoExit":[1,0],"startInk":[0,1,0,0,0,0]},
+  {"id":"plate-7-324989","chapter":7,"title":"印缝","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":7,"h":3,"start":[6,1],"echoStart":[3,2],"startInk":[1,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[4,1],"echoExit":[4,2],"tiles":[".",".",".",".",".","#","#",".","#","D1","D1",".",".",".","X","#",".",".",".","#","#"]},
+  {"id":"plate-8-8763588","chapter":7,"title":"扣页","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":4,"start":[1,1],"echoStart":[3,2],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[0,0],"echoExit":[3,3],"tiles":[".",".","O","B1","#",".",".","#","#","#","X",".","#","#","A1","."]},
+  {"id":"plate-8-8353109","chapter":7,"title":"双盘","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":7,"h":3,"start":[6,1],"echoStart":[3,2],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[5,2],"tiles":[".",".",".","#","#","#","#","A1","#","X","M","#","#",".","#","#","#",".",".",".","B1"]},
+  {"id":"plate-8-7260562","chapter":7,"title":"料台","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[2,1],"echoStart":[1,0],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,2],"echoExit":[0,1],"tiles":[".",".","#","#",".","X",".","B1",".","O","A1","#"]},
+  {"id":"atelier-b-ox-19","chapter":7,"title":"左台右门","subtitle":"两件机关相扣","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":3,"h":5,"tiles":["#",".","#","#",".","O","X",".",".","#","B1","A1","#",".","#"],"start":[1,4],"echoStart":[1,1],"exit":[1,0],"echoExit":[1,2],"startInk":[0,0,0,0,1,0]},
+  {"id":"plate-7-126469","chapter":7,"title":"铁扣","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":6,"h":5,"start":[1,2],"echoStart":[2,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0],"exit":[5,1],"echoExit":[3,1],"tiles":["#","#","X","O","#","#",".",".",".",".",".",".","#",".","#","#","#","#","#","A1","#","#","#","#","#","B1","#","#","#","#"]},
+  {"id":"atelier-new-ox-214","chapter":7,"title":"迂回卷边","subtitle":"窄门与递墨","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":3,"h":5,"tiles":["#",".","#","#","A1",".","#","O",".","#","B1",".",".","X","#"],"start":[2,1],"echoStart":[2,3],"exit":[1,0],"echoExit":[2,2],"startInk":[0,0,1,0,0,0]},
+  {"id":"plate-7-122221","chapter":7,"title":"斑墨","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":5,"h":4,"start":[1,1],"echoStart":[2,2],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[0,1],"echoExit":[4,1],"tiles":["#",".",".","#","#",".",".","O","B1",".","#","#",".","#","A1","#","#","X","#","#"]},
+  {"id":"plate-8-7036750","chapter":7,"title":"换轴","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[1,1],"echoStart":[1,0],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,1],"exit":[0,2],"echoExit":[0,0],"tiles":[".",".","#","X",".","#",".","O","B1","A1","#","#"]},
+  {"id":"plate-8-7135380","chapter":7,"title":"并肩","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":3,"start":[4,2],"echoStart":[2,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[0,0],"echoExit":[2,2],"tiles":[".","X",".","#","#","B1",".",".","#","#","O","#",".","A1","."]},
+  {"id":"plate-8-7311314","chapter":7,"title":"绕脊","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[2,0],"echoStart":[1,1],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[1,0],"echoExit":[2,1],"tiles":["#",".",".","#","#",".",".","#","A1","O","X","B1"]},
+  {"id":"plate-8-7732928","chapter":7,"title":"握印","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[1,1],"echoStart":[1,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,2],"echoExit":[2,2],"tiles":["O","A1","#","X",".","#",".",".",".",".","#","B1"]},
+  {"id":"plate-8-8054348","chapter":7,"title":"看台","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[1,0],"echoStart":[2,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0],"exit":[2,0],"echoExit":[0,0],"tiles":[".",".",".","#","A1","X","O","B1","#","#",".","#"]},
+  {"id":"plate-8-8362368","chapter":7,"title":"替章","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[2,2],"echoStart":[1,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,1,0,0,0],"exit":[2,0],"echoExit":[0,1],"tiles":["O","X",".","#",".",".",".","B1","A1",".",".","#"]},
+  {"id":"atelier-new-ox-89","chapter":7,"title":"偏字间","subtitle":"窄门与递墨","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":4,"h":4,"tiles":["#",".",".","#",".","B1",".","#","#","O",".","#","#","#","X","A1"],"start":[0,1],"echoStart":[2,2],"exit":[1,0],"echoExit":[2,1],"startInk":[0,0,1,0,0,0]},
+  {"id":"plate-8-7283472","chapter":7,"title":"跳墙","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":5,"start":[2,0],"echoStart":[1,4],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,1,0,0],"exit":[0,2],"echoExit":[1,1],"tiles":["#","B1",".","#",".",".",".","A1","O","#","X","#","#",".","#"]},
+  {"id":"plate-8-8311565","chapter":7,"title":"隔拍","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":3,"start":[2,1],"echoStart":[2,2],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"echoExit":[4,2],"tiles":[".",".","#","#","#",".","M",".","#","B1","A1","#",".","X","."]},
+  {"id":"plate-7-106611","chapter":7,"title":"流成","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":4,"h":4,"start":[3,1],"echoStart":[2,1],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,3],"echoExit":[0,2],"tiles":["#","X","#","#","#",".",".",".",".",".","#",".","O",".","B1","A1"]},
+  {"id":"plate-7-110881","chapter":7,"title":"横线","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":7,"h":2,"start":[4,1],"echoStart":[0,0],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[5,1],"echoExit":[3,0],"tiles":[".","O","X",".","#","#","#",".","#",".","A1",".",".","B1"]},
+  {"id":"atelier-b-xd-23","chapter":8,"title":"递成同拍","subtitle":"递墨之后同拍","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":3,"h":3,"tiles":[".",".",".","#",".",".","X","D1","D1"],"start":[2,1],"echoStart":[1,1],"exit":[2,0],"echoExit":[1,0],"startInk":[1,0,0,0,1,0]},
+  {"id":"plate-8-348442","chapter":8,"title":"两种迟到","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":6,"start":[3,4],"echoStart":[3,3],"startInk":[1,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[4,4],"echoExit":[4,3],"tiles":["#","#","#",".",".","#","#","#","#","D1","#","#","#","#","D1","#",".",".",".",".","X",".","#",".",".","#","#",".",".","."]},
+  {"id":"atelier-b-xd-40","chapter":8,"title":"合印回梯","subtitle":"递墨之后同拍","intro":"图案区分印记、归位旗和机关；回声栏显示已经排队的实际方向。","w":5,"h":4,"tiles":[".","D1","D1","#","#",".",".",".",".","X",".","#","#",".",".","#","#","#",".","."],"start":[3,3],"echoStart":[1,1],"exit":[3,2],"echoExit":[3,1],"startInk":[0,1,0,0,1,0]},
+  {"id":"plate-8-8492244","chapter":8,"title":"紧急谱","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":5,"start":[1,2],"echoStart":[2,3],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,3],"echoExit":[2,0],"tiles":["#","#",".","#","#","B1",".",".","X",".","O",".","A1","#","#"]},
+  {"id":"plate-8-8674254","chapter":8,"title":"回拍成章","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":2,"start":[0,0],"echoStart":[1,1],"startInk":[0,0,0,0,1,0],"echoInk":[0,0,0,0,0,0],"exit":[3,1],"echoExit":[2,0],"tiles":[".","X",".","A1","B1","#",".","O",".","#"]},
+  {"id":"plate-8-8351368","chapter":8,"title":"借来靠岸","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[1,0],"echoStart":[1,2],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[0,1],"echoExit":[0,3],"tiles":[".",".","#",".","O","#","X",".","#",".","A1","B1"]},
+  {"id":"plate-8-8483399","chapter":8,"title":"空鼓换墨","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[2,0],"echoStart":[2,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,0,1],"exit":[3,2],"tiles":["#","#",".","M","#","#",".","B1","A1","X",".","."]},
+  {"id":"plate-8-8481672","chapter":8,"title":"三声相让","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":3,"start":[3,1],"echoStart":[1,2],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,0],"echoExit":[3,2],"tiles":["B1",".",".",".","O","A1",".","X",".","#",".",".",".",".","#"]},
+  {"id":"plate-8-8422529","chapter":8,"title":"井上分面","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":2,"start":[2,1],"echoStart":[0,1],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[1,0],"tiles":["M",".","B1","#","#",".",".",".","X","A1"]},
+  {"id":"plate-8-8671180","chapter":8,"title":"横步合围","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":6,"h":3,"start":[0,2],"echoStart":[4,0],"startInk":[0,0,0,1,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,1],"echoExit":[5,2],"tiles":["B1","#","#","#",".",".","O",".",".",".","X","A1",".","#","#","#","#","."]},
+  {"id":"plate-8-123853","chapter":8,"title":"镜灯接轨","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":8,"h":6,"start":[5,0],"echoStart":[3,1],"startInk":[0,0,0,1,0,1],"echoInk":[0,0,0,0,0,0],"exit":[4,0],"echoExit":[1,5],"tiles":["#","#","D1",".",".",".","#","#","#","#","#",".","#","#","#","#","#","#","#",".","#","#","#","#","#","#","#","O","#","#","#","#","#","#","#",".","#","#","#","#","X",".","A1",".","D1",".",".","."]},
+  {"id":"plate-8-7245840","chapter":8,"title":"两响依旧","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[3,1],"echoStart":[0,1],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,2],"echoExit":[1,0],"tiles":["#",".","A1","#",".","X",".",".","O",".","#","B1"]},
+  {"id":"plate-8-7324044","chapter":8,"title":"重回印台","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[0,1],"echoStart":[2,2],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,1],"echoExit":[1,2],"tiles":["#","B1","#",".","X",".","O",".",".","#","#","T1"]},
+  {"id":"plate-8-7377682","chapter":8,"title":"双线试奏","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":5,"start":[3,2],"echoStart":[1,0],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,3],"echoExit":[0,1],"tiles":["#",".","#","#",".","X","A1","#","#","O",".",".","#",".","#",".","#","#","B1","."]},
+  {"id":"plate-8-8042772","chapter":8,"title":"末笔逆签","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":6,"h":3,"start":[5,0],"echoStart":[1,0],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[4,0],"tiles":["B1",".",".",".",".",".","#","#",".","#","O","X",".","T1",".","#","#","#"]},
+  {"id":"plate-8-8708038","chapter":8,"title":"最远半拍","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[1,2],"echoStart":[2,2],"startInk":[0,0,1,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[1,3],"echoExit":[0,2],"tiles":["#","A1","#","O","X","#",".",".",".","#",".","B1"]},
+  {"id":"plate-8-7520984","chapter":8,"title":"失而复色","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":4,"start":[1,1],"echoStart":[1,0],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[2,2],"echoExit":[0,0],"tiles":[".",".","#","B1","X",".",".",".",".","#",".","#","O","#","A1","#"]},
+  {"id":"plate-8-8559634","chapter":8,"title":"错笺飞舞","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":6,"h":3,"start":[2,2],"echoStart":[5,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[4,1],"echoExit":[1,1],"tiles":["#","#","#","#",".","#","#",".","X","O",".",".",".","A1",".","#","#","B1"]},
+  {"id":"plate-8-8423056","chapter":8,"title":"壁上两旗","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":6,"h":4,"start":[0,1],"echoStart":[2,0],"startInk":[0,0,0,0,0,0],"echoInk":[1,0,0,0,0,0],"exit":[5,2],"echoExit":[2,3],"tiles":["#","#",".","#","#","#",".",".","O","#","#","#","A1","#","B1",".","#",".","#","#",".","X",".","."]},
+  {"id":"plate-7-119311","chapter":8,"title":"换鼓重奏","subtitle":"叠版印样","intro":"先认纸格上的图案，再看回声下一拍实际执行的方向。","w":7,"h":4,"start":[5,2],"echoStart":[4,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,0,0,0,1,0],"exit":[0,1],"echoExit":[6,1],"tiles":["O","A1",".","#","#","#","#",".","#",".",".","#",".",".","#","#","#","X",".",".",".","#","#","#","#","#","#","B1"]},
+  {"id":"plate-8-7154754","chapter":8,"title":"折返一声","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":3,"h":4,"start":[0,1],"echoStart":[1,2],"startInk":[0,1,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[0,2],"echoExit":[0,0],"tiles":[".","O","A1",".","X","#",".",".","#","#","B1","#"]},
+  {"id":"plate-8-8553226","chapter":8,"title":"半尺横渡","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[3,1],"echoStart":[2,1],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[3,0],"echoExit":[1,0],"tiles":["#",".","X",".","B1","O",".",".","#","#","A1","#"]},
+  {"id":"plate-8-8594636","chapter":8,"title":"最后共影","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":4,"h":3,"start":[0,1],"echoStart":[1,2],"startInk":[0,0,0,0,0,0],"echoInk":[0,1,0,0,0,0],"exit":[0,2],"echoExit":[2,2],"tiles":["#","B1","#","#",".","X","O","#",".",".",".","A1"]},
+  {"id":"plate-8-8765404","chapter":8,"title":"镜下回火","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":5,"h":4,"start":[4,3],"echoStart":[0,1],"startInk":[0,0,0,0,0,1],"echoInk":[0,0,0,0,0,0],"exit":[0,0],"echoExit":[3,2],"tiles":[".",".","#","#","#",".",".",".","#","B1","A1","#","X",".","O","#","#",".","#","."]},
+  {"id":"plate-8-7668822","chapter":8,"title":"半声归途","subtitle":"合拍印样","intro":"两枚印石依次收到口令。旗帜、印记与机关均依图示。","w":7,"h":3,"start":[5,1],"echoStart":[5,2],"startInk":[1,0,0,0,0,0],"echoInk":[0,0,0,0,0,0],"exit":[4,0],"tiles":["A1","#","#","#",".","#","#","B1",".",".","X","O",".",".","#",".","#","#","#",".","."]}
+]);
+
+</script>
+
+<script>
+(()=>{
+"use strict";
+// CHROMAFOLD · Orthographic toy stage. All of the artwork is generated here.
+const PI = Math.PI, TAU = PI*2, S = .605, Z = Math.sqrt(2*(1-S*S));
+const INK = [
+  { name:'空白', base:'#394071', light:'#6972a9', dark:'#232749' },
+  { name:'朱红', base:'#ff605c', light:'#ff9b80', dark:'#bd274b' },
+  { name:'海蓝', base:'#3187f8', light:'#6fd7ff', dark:'#274db1' },
+  { name:'琥珀', base:'#ffb21e', light:'#ffe677', dark:'#c36613' },
+  { name:'紫罗兰', base:'#9856ee', light:'#d793fe', dark:'#6733ae' }
+];
+const X=[1,0,0], Y=[0,1,0], UP=[0,0,1];
+const NORMAL=[UP,[0,0,-1],[0,-1,0],X,Y,[-1,0,0]];
+const FACE_U=[X,X,[-1,0,0],[0,-1,0],X,Y], FACE_V=[Y,[0,-1,0],[0,0,-1],[0,0,-1],[0,0,-1],[0,0,-1]];
+const STEP={U:[0,-1],D:[0,1],L:[-1,0],R:[1,0]};
+const lerp=(a,b,t)=>a+(b-a)*t;
+const mix=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
+const plus=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k];
+const gradient=(c,x0,y0,x1,y1,...cs)=>{
+  let g=c.createLinearGradient(x0,y0,x1,y1);
+  cs.forEach((color,i)=>g.addColorStop(i/(cs.length-1),color));
+  return g;
+};
+const fill=(c,color)=>{ c.fillStyle=color; c.fill() };
+const stroke=(c,color,width)=>{c.strokeStyle=color;c.lineWidth=width;c.stroke()};
+function rr(c,x,y,w,h,r,color,line,width){
+  c.beginPath();
+  if(c.roundRect) c.roundRect(x,y,w,h,r);
+  else {
+    r=Math.min(w/2,h/2,r);
+    c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);
+    c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();
+  }
+  if(color)fill(c,color);if(line)stroke(c,line,width);
+}
+function dot(c,x,y,r,color,line,w){
+  c.beginPath();c.arc(x,y,r,0,TAU);if(color)fill(c,color);if(line)stroke(c,line,w);
+}
+function path(c,pts,color,line,w,close=true){
+  c.beginPath();pts.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));
+  if(close)c.closePath();if(color)fill(c,color);if(line)stroke(c,line,w);
+}
+function icon(c,id,rad,color,outline=false,line=.035){
+  if(+id===1) {dot(c,0,0,rad,outline?null:color,outline?color:null,line);return}
+  let pts=[], n=+id===2?4:+id===3?3:8;
+  for(let i=0;i<n;i++){
+    const a=i*TAU/n-PI/2, r=rad*(n===8&&i%2?.46:1);
+    pts.push([Math.cos(a)*r,Math.sin(a)*r+(n===3?rad*.13:0)]);
+  }
+  path(c,pts,outline?null:color,color,outline?line:Math.min(line,rad*.12));
+}
+function circularArrow(c,x,y,r,sign,color,lw){
+  c.save();c.translate(x,y);c.scale(sign,1);
+  const end=.15;
+  c.beginPath();c.arc(0,0,r,.98,end);
+  stroke(c,color,lw);
+  const xt=Math.cos(end)*r, yt=Math.sin(end)*r;
+  path(c,[[xt-r*.42,yt-r*.34],[xt,yt+r*.11],[xt+r*.42,yt-r*.26]],null,color,lw,false);
+  c.restore();
+}
+function drawTile(c,t,done,exit,open){
+  c.lineJoin=c.lineCap='round';
+  const inset=gradient(c,-.42,-.42,.42,.42,'#ffffff','#fcfbf3','#ecece5');
+  rr(c,-.482,-.482,.964,.964,.063,inset,'#fffcf4',.013);
+  const stackedGoal=exit&&/^[TDNAB]/.test(t);
+  if (exit&&!stackedGoal){
+    rr(c,-.408,-.408,.816,.816,.09,open?'#76edbe':'#d6e6de',open?'#158976':'#6e9e99',.027);
+    rr(c,-.308,-.308,.616,.616,.074,open?'#179c80':'#f7fbf1');
+    for(let k=0;k<4;k++){
+      path(c,[[-.08,-.356],[0,-.298],[.08,-.356]],null,open?'#fffdce':'#639791',.042,false);
+      c.rotate(PI/2);
+    }
+    const col=exit===2?'#7d4b96':open?'#fffecc':'#4d8882';
+    if(exit===2){c.save();c.setLineDash([.08,.037]);rr(c,-.381,-.381,.762,.762,.07,null,col,.026);c.restore();}
+    path(c,[[-.117,.17],[-.117,-.155]],null,col,.044,false);
+    path(c,[[-.114,-.15],[.152,-.088],[-.114,.02]],col,col,.023);
+    return;
+  }
+  const k=t[0], id=+t[1], ink=INK[id];
+  if(t==='X'){
+    rr(c,-.423,-.423,.846,.846,.109,gradient(c,-.4,-.3,.4,.37,'#dbfbf6','#a5e6e7','#75b2df'),'#375f92',.03);
+    dot(c,-.176,-.084,.107,'#fff9e8','#3c6a88',.03);
+    path(c,[[.172,.008],[.276,.108],[.172,.207],[.064,.108]],'#f8f0fe','#6e5097',.025);
+    path(c,[[-.28,.223],[-.108,.272],[.055,.236],[.11,.186],[.07,.295],[.11,.186],[-.009,.183]],null,'#3f7187',.026,false);
+    path(c,[[.277,-.183],[.128,-.253],[-.037,-.213],[-.097,-.158],[-.034,-.283],[-.097,-.158],[.024,-.159]],null,'#55488a',.026,false);
+  }else if(t==='O'){
+    rr(c,-.41,-.41,.82,.82,.09,'#e2d8c8','#735a50',.033);
+    rr(c,-.20,-.335,.40,.67,.055,gradient(c,-.18,-.3,.2,.3,'#fffbe8','#eec487'),'#785747',.026);
+    for(let a of [-1,1]){
+      path(c,[[a*.33,-.27],[a*.33,.27]],null,'#805b48',.043,false);
+      path(c,[[a*.31,-.1],[a*.23,0],[a*.31,.1]],null,'#805b48',.03,false);
+    }
+  }else if(k==='A'||k==='B'){
+    const isMain=k==='A', mark=isMain?'#285678':'#784ca1';
+    rr(c,-.429,-.429,.858,.858,.097,done?ink.base:isMain?'#d4ecf1':'#e9dbf8',mark,.033);
+    rr(c,-.346,-.346,.692,.692,.069,done?ink.dark:'#fffdf2',mark,.026);
+    if(!isMain){c.save();c.setLineDash([.067,.05]);rr(c,-.415,-.415,.83,.83,.09,null,mark,.032);c.restore();}
+    if(done)path(c,[[-.176,-.008],[-.044,.13],[.185,-.126]],null,'#fffde7',.083,false);
+    else {c.save();c.translate(0,.063);icon(c,id,.162,ink.dark,true,.042);c.restore();}
+    if(isMain)rr(c,-.067,-.295,.134,.093,.012,done?'#fff5dc':mark);
+    else path(c,[[0,-.31],[.071,-.247],[0,-.19],[-.071,-.247]],done?'#fff5dc':mark);
+  }else if(k==='D'||k==='N'){
+    rr(c,-.422,-.422,.844,.844,.094,done?ink.base:k==='D'?'#e7d7f7':'#ffeed8',ink.dark,.026);
+    rr(c,-.342,-.342,.684,.684,.079,done?ink.dark:'#fffaf2','#fffaf2',.022);
+    if(done)path(c,[[-.171,0],[-.039,.12],[.187,-.145]],null,'#fffde7',.083,false);
+    else {
+      c.save();c.translate(-.104,-.03);icon(c,k==='N'?(id===1?2:1):id,.115,ink.dark,k==='N',.036);c.restore();
+      c.save();c.translate(.125,.08);icon(c,id,.112,ink.base,true,.041);c.restore();
+      if(k==='N')path(c,[[.226,-.182],[.071,-.18]],null,'#b05d48',.044,false);
+    }
+  }else if(t==='M'){
+    rr(c,-.42,-.42,.84,.84,.1,gradient(c,-.3,-.3,.4,.4,'#e2f9e9','#a2e1c5','#79bbdd'),'#487b83',.03);
+    dot(c,0,0,.3,'#e8fbf8','#52898f',.028);
+    path(c,[[-.22,0],[.22,0], [.125,-.09]],null,'#395f83',.048,false);
+    path(c,[[-.222,0],[-.113,.095]],null,'#395f83',.048,false);
+  }else if(k==='P'){
+    rr(c,-.44,-.44,.88,.88,.16,ink.dark);
+    rr(c,-.398,-.39,.796,.79,.136,gradient(c,-.36,-.4,.24,.42,ink.dark,ink.base,ink.base,ink.light));
+    rr(c,-.372,-.355,.744,.731,.123,null,'rgba(255,255,255,.35)',.018);
+    icon(c,id,.179,'#fffcec',false,.026);
+    rr(c,-.302,-.311,.232,.042,.022,'#fffdeb');
+    dot(c,-.307,-.208,.022,'#fffdef');
+    dot(c,.245,.223,.046,'rgba(255,255,255,.42)');
+    dot(c,.268,.12,.018,'rgba(255,255,255,.74)');
+  }else if(k==='T'){
+    rr(c,-.424,-.424,.848,.848,.104,done?ink.base:ink.light,ink.dark,.035);
+    rr(c,-.358,-.358,.716,.716,.088,done?ink.dark:'#fffcf4','#fffcf4',.019);
+    if(done){
+      path(c,[[-.176,-.008],[-.044,.13],[.185,-.126]],null,'#fffde7',.083,false);
+    }else{
+      icon(c,id,.21,ink.dark,true,.064);
+      for(let a=0;a<4;a++){
+        path(c,[[-.3,-.213],[-.3,-.3],[-.213,-.3]],null,ink.dark,.034,false); c.rotate(PI/2);
+      }
+    }
+  }else if(t==='!'){
+    rr(c,-.41,-.41,.82,.82,.085,'#eae9f2','#74698b',.023);
+    for(let k=0;k<2;k++){
+      for(let i=-3;i<=3;i++)path(c,[[i*.089-.016,-.35],[i*.089+.016,-.29]],null,'#877c9d',.028,false);
+      c.rotate(PI);
+    }
+    dot(c,0,0,.172,'white','#6e6188',.037);
+    path(c,[[-.125,.125],[.125,-.125]],null,'#6e6188',.035,false);
+  }else if(t==='W'){
+    rr(c,-.431,-.431,.862,.862,.137,gradient(c,-.36,-.35,.31,.4,'#24b1b9','#73eced','#d2fff6'),'#268e9c',.028);
+    c.beginPath();c.moveTo(0,-.295);c.bezierCurveTo(.072,-.164,.204,-.064,.204,.068);
+    c.bezierCurveTo(.204,.334,-.204,.334,-.204,.068);c.bezierCurveTo(-.204,-.064,-.072,-.164,0,-.295);
+    fill(c,'#fbffff');stroke(c,'#187b93',.034);
+    c.beginPath();c.arc(0,.062,.119,.1,1.2);stroke(c,'#5dcfd1',.025);
+    dot(c,.24,-.232,.042,'white');dot(c,-.287,.144,.025,'white');
+  }else if(t==='I'){
+    rr(c,-.46,-.46,.92,.92,.074,gradient(c,-.36,-.28,.31,.4,'#9ad7ff','#e2fdff','#9edaf9'),'#6fb0d4',.021);
+    for(let k=0;k<2;k++){
+      path(c,[[-.41,.016],[.016,-.41]],null,'#f7ffff',.043,false);
+      path(c,[[-.38,-.178],[-.178,-.38]],null,'#f7ffff',.022,false);
+      c.rotate(PI);
+    }
+    for(let k=0;k<6;k++){
+      path(c,[[0,0],[0,.247]],null,'#3280ac',.029,false);
+      path(c,[[-.058,.166],[0,.207],[.058,.166]],null,'#3280ac',.023,false);
+      c.rotate(PI/3);
+    }
+  }else if(t==='C'){
+    dot(c,0,0,.423,'#d7d3ed','#595182',.028);
+    dot(c,0,0,.353,'#8478c2','#fff9e6',.02);
+    for(let i=0;i<2;i++){
+      c.beginPath();c.arc(0,0,.228,.24,2.66);stroke(c,'#fffef2',.04);
+      path(c,[[-.105,.127],[-.214,.102],[-.21,.212]],null,'#fffef2',.04,false);
+      c.rotate(PI);
+    }
+    dot(c,0,0,.06,'#fff9e6');
+  }else if(t==='G'||t==='H'){
+    const colors=t==='G'?['#995b36','#f7ce7b']:['#795176','#f2c0e4'];
+    for(let k=0;k<10;k++){
+      rr(c,-.069,-.417,.138,.21,.026,colors[0]);c.rotate(TAU/10);
+    }
+    dot(c,0,0,.344,colors[1],colors[0],.042);
+    circularArrow(c,0,0,.197,t==='G'?1:-1,colors[0],.051);
+  }else{
+    dot(c,0,0,.033,'#d8dcd8');
+  }
+  if(stackedGoal){c.save();c.translate(.293,-.29);dot(c,0,0,.137,exit===2?'#8257ad':'#147e69','#fffbed',.025);path(c,[[-.045,.072],[-.045,-.069],[.066,-.041],[-.045,.004]],null,'#fffdf0',.027,false);c.restore();}
+}
+function tileSample(canvas,t){
+  const c=canvas.getContext('2d');
+  c.setTransform(canvas.width*.96,0,0,canvas.height*.96,canvas.width*.5,canvas.height*.5);
+  drawTile(c,t,false,t==='exit',true);
+}
+function cubeFace(c,face,paint,brightness){
+  c.lineJoin=c.lineCap='round';
+  const ink=INK[paint];
+  rr(c,-.5,-.5,1,1,.067,'#252a50','#22294d',.029);
+  rr(c,-.472,-.472,.944,.944,.08,gradient(c,-.27,-.48,.18,.47,'#777eab','#464d7f','#343960'),'#9ca3d0',.018);
+  rr(c,-.406,-.406,.812,.812,.092,gradient(c,-.31,-.37,.28,.38,ink.light,ink.base,ink.base,ink.dark),'#252949',.026);
+  rr(c,-.371,-.369,.742,.738,.069,null,'rgba(255,255,255,.24)',.015);
+  if(paint){
+    icon(c,paint,.205,'#fffdef');
+    rr(c,-.284,-.312,.22,.037,.019,'rgba(255,255,255,.77)');
+  }else if(face===4){
+    for(let x of [-.145,.145]){
+      rr(c,x-.049,-.114,.098,.19,.047,'#fffbdf');
+      rr(c,x*1.31-.044,.115,.088,.042,.022,'#ff9a8a');
+    }
+  }else{
+    // Tiny inset socket on a clean face, distinct from every paint glyph.
+    dot(c,0,0,.128,'#414a78','#919ccc',.024);
+    dot(c,0,0,.066,'#cbd4ec');
+    for(let x of [-.271,.271])for(let y of [-.271,.271])dot(c,x,y,.024,'#a5acd1');
+  }
+  if(brightness<1)rr(c,-.49,-.49,.98,.98,.068,'rgba(15,27,64,'+((1-brightness)*.43)+')');
+  if(brightness>.94)rr(c,-.47,-.47,.94,.94,.068,'rgba(255,255,255,.06)');
+}
+function rigid(axis,a){
+  const ca=Math.cos(a), sa=Math.sin(a);
+  return v=>{
+    let [x,y,z]=v;
+    return axis===0?[x,ca*y-sa*z,sa*y+ca*z]:axis===1?[ca*x+sa*z,y,ca*z-sa*x]:[ca*x-sa*y,sa*x+ca*y,z];
+  };
+}
+function pose(s,m){
+  const f=m?m.from:s, to=m&&m.to;
+  let center=[f.x+.5,f.y+.5,.511], rot=v=>v, lift=0;
+  if(m){
+    const a=to.action, t=m.t, dir=STEP[a];
+    if(to.kind==='spin'){
+      rot=rigid(2,(a==='E'?1:-1)*t*PI/2);
+      center[2]+=.044*Math.sin(t*PI);
+    }else if(to.kind==='slide'){
+      center=mix(center,[to.x+.5,to.y+.5,.511],t);
+    }else if(dir){
+      const [dx,dy]=dir;
+      const pivot=[center[0]+.5*dx,center[1]+.5*dy,.011];
+      rot=rigid(dx?1:0,(dx||-dy)*t*PI/2);
+      center=plus(pivot,rot([-.5*dx,-.5*dy,.5]));lift=center[2]-.511;
+    }
+  }
+  const vectors=[3,4,0].map(id=>NORMAL[f.o.indexOf(id)]);
+  const orient=v=>rot([0,1,2].map(i=>v[0]*vectors[0][i]+v[1]*vectors[1][i]+v[2]*vectors[2][i]));
+  return {center,orient,lift};
+}
+class Board {
+  constructor(canvas){
+    this.el=canvas; this.c=canvas.getContext('2d',{alpha:true});
+    this.cache=document.createElement('canvas');this.w=0;this.h=0;this.dpr=1;
+    this.flat=false;
+  }
+  setFlat(v){if(v!==this.flat){this.flat=v;this.level=null}}
+  resize(level){
+    const w=this.el.clientWidth, h=this.el.clientHeight;
+    if(!w||!h)return;
+    const dpr=Math.max(1,Math.min(2.35,window.devicePixelRatio||1,Math.sqrt(3800000/(w*h))));
+    if(this.w===w&&this.h===h&&this.dpr===dpr&&this.level===level)return;
+    this.dpr=dpr;this.w=w;this.h=h;this.level=level;
+    this.el.width=this.cache.width=Math.max(1,Math.round(w*dpr));
+    this.el.height=this.cache.height=Math.max(1,Math.round(h*dpr));
+    const cells=[];let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity,tg=0;
+    level.tiles.forEach((t,i)=>{
+      if(t==='#')return;
+      const x=i%level.w,y=(i/level.w)|0, exit=level.echoExit&&x===level.echoExit[0]&&y===level.echoExit[1]?2:level.exit&&x===level.exit[0]&&y===level.exit[1]?1:0;
+      cells.push({x,y,t,exit,bit:level.bits[i]||0n});
+      minX=Math.min(minX,x-y-1);maxX=Math.max(maxX,x-y+1);
+      minY=Math.min(minY,(x+y)*S);maxY=Math.max(maxY,(x+y+2)*S);
+    });
+    this.cells=cells.sort((a,b)=>(a.x+a.y)-(b.x+b.y));
+    this.fullMask=level.all;this.mask=null;
+    const margin=Math.max(6,Math.min(15,w*.022));
+    if(this.flat){minX=0;maxX=level.w;minY=0;maxY=level.h}
+    else {minY-=1.33;maxY+=1.17}
+    const radius=Math.max(1,Math.min((w-margin*2)/(maxX-minX+.36),(h-margin*2)/(maxY-minY+.25),122));
+    this.r=radius; this.ox=w/2-(minX+maxX)*radius/2;
+    this.oy=h/2-(minY+maxY)*radius/2;
+    this.b={minX,minY,maxX,maxY};
+  }
+  p(v){
+    return this.flat?[this.ox+v[0]*this.r,this.oy+v[1]*this.r]:
+      [this.ox+(v[0]-v[1])*this.r,this.oy+((v[0]+v[1])*S-v[2]*Z)*this.r]
+  }
+  floor(px,py){
+    if(this.flat)return [(px-this.ox)/this.r,(py-this.oy)/this.r];
+    const a=(px-this.ox)/this.r,b=(py-this.oy)/(this.r*S);
+    return [(a+b)*.5,(b-a)*.5];
+  }
+  pick(px,py,s){
+    const [x,y]=this.floor(px,py),dx=Math.floor(x)-s.x,dy=Math.floor(y)-s.y;
+    if(!dx&&!dy)return null;
+    if(x<0||y<0||x>=this.level.w||y>=this.level.h||this.level.tiles[Math.floor(x)+Math.floor(y)*this.level.w]==='#')return null;
+    if(!dx)return dy>0?'D':'U';
+    if(!dy)return dx>0?'R':'L';
+    return null;
+  }
+  surface(c,o,u,v,draw){
+    const a=this.p(o),b=this.p(plus(o,u)),d=this.p(plus(o,v));
+    c.save(); c.transform(b[0]-a[0],b[1]-a[1],d[0]-a[0],d[1]-a[1],a[0],a[1]);
+    draw(c);c.restore();
+  }
+  slab(c,x,y,side,a,b,colors){
+    const center=side===0?[x+1,y+.5,a]:[x+.5,y+1,a], u=side===0?Y:X;
+    this.surface(c,center,u,[0,0,-1],g=>{
+      const grad=gradient(g,0,0,0,a-b,...colors);
+      g.fillStyle=grad;g.fillRect(-.505,-.004,1.01,a-b+.008);
+      g.fillStyle='rgba(249,255,255,.16)';g.fillRect(-.498,0,.019,a-b);
+      g.fillStyle='rgba(53,69,95,.09)';g.fillRect(.477,0,.02,a-b);
+    });
+  }
+  rebuild(mask){
+    this.mask=mask;
+    const c=this.cache.getContext('2d');
+    c.setTransform(this.dpr,0,0,this.dpr,0,0);c.clearRect(0,0,this.w,this.h);
+    const {w,h,tiles}=this.level;
+    const z=(x,y)=>x<0||y<0||x>=w||y>=h||tiles[y*w+x]==='#';
+    const b=this.b, r=this.r, cy=this.oy+b.maxY*r-r*.08;
+    c.save();c.translate(this.w*.5,cy);c.scale((b.maxX-b.minX)*r*.51,r*.77);
+    let g=c.createRadialGradient(0,0,.05,0,0,1);
+    g.addColorStop(0,'rgba(44,100,131,.22)');g.addColorStop(1,'rgba(49,128,152,0)');
+    dot(c,0,0,1,g);c.restore();
+    for(let {x,y,t,bit,exit} of this.cells){
+      if(!this.flat)for(let k=0;k<2;k++){
+        const right=k===0, outside=z(x+Number(right),y+Number(!right));
+        if(outside){
+          const depth=.68+.045*((13*x+7*y+4)%3);
+          this.slab(c,x,y,k,-.25,-depth,right?['#428ca0','#4ea7aa','#447f9a']:['#6fbab0','#83cbba','#65adaf']);
+          this.slab(c,x,y,k,-.185,-.305,right?['#257580','#3d8f91']:['#408e8f','#60ac9b']);
+          this.slab(c,x,y,k,-.17,-.209,right?['#67bdae','#74cfb7']:['#94dfb5','#b2e8ba']);
+          this.surface(c,right?[x+1,y+.5,-.47]:[x+.5,y+1,-.47],right?Y:X,[0,0,-1],g=>{
+            for(let j=0;j<3;j++){
+              let xx=((x*11+y*17+j*31+k*3)%83)/100-.42,yy=((x*11+y*9+j*21+k)%23)/100-.11;
+              rr(g,xx,yy,.077,.035,.016,'rgba(211,255,224,.33)');
+            }
+          });
+        }
+        this.slab(c,x,y,k,0,-.173,right?['#c3d3dd','#a3b7cd']:['#e0e8e1','#bfced6']);
+      }
+      this.surface(c,[x+.5,y+.5,0],X,Y,c=>{
+        c.fillStyle='#a4b9c4';c.fillRect(-.504,-.504,1.008,1.008);
+        drawTile(c,t,Boolean(mask&bit),exit,this.fullMask===mask);
+      });
+    }
+  }
+  cube(c,s,fx,echo){
+    let {center,orient,lift}=pose(s,fx.motion);
+    if(echo){center[2]+=.055;if(fx.overlap){center[0]+=.122;center[1]-=.122;center[2]+=.043;}}
+    if(fx.bump){
+      let v=STEP[fx.bump.a]||[0,0],q=fx.bump.t;
+      let d=Math.sin(q*PI*2)*.084*(1-q);
+      center[0]+=v[0]*d;center[1]+=v[1]*d;center[2]+=.037*Math.sin(q*PI);
+    }
+    this.surface(c,[center[0]+.06,center[1]+.07,.01],X,Y,g=>{
+      g.globalAlpha=(echo?.52:1)*(1-lift*2);
+      rr(g,-.53,-.54,1.08,1.08,.149,'rgba(46,47,79,.14)');
+      rr(g,-.485,-.485,.97,.97,.099,'rgba(41,43,68,.23)');
+    });
+    let faces=fx.motion?fx.motion.faces:s.faces;
+    for(let j=0;j<6;j++){
+      let n=orient(NORMAL[j]),visible=this.flat?n[2]:(n[0]+n[1])*Z+n[2]*2*S;
+      if(visible<.002)continue;
+      const o=plus(center,n,.499),u=orient(FACE_U[j]),v=orient(FACE_V[j]);
+      this.surface(c,o,u,v,g=>{
+        g.globalAlpha=echo?.73:1;
+        cubeFace(g,j,faces[j],.52+n[2]*.48+n[1]*.23-n[0]*.12);
+        if(echo){rr(g,-.47,-.47,.94,.94,.073,'rgba(153,97,255,.22)','#e9d8ff',.047);if(!faces[j])dot(g,0,0,.167,null,'#f8ccff',.044);}
+      });
+    }
+  }
+  splash(c,s,event){
+    const [px,py]=this.p([s.x+.5,s.y+.5,.47]), r=this.r, q=event.t;
+    const pal=event.id?INK[event.id]:null;
+    c.save();c.globalAlpha=1-Math.pow(q,2);
+    for(let k=0;k<14;k++){
+      const a=k*2.4, d=r*(.56+q*(.74+(k%5)*.12));
+      const x=px+Math.sin(a)*d,y=py+Math.cos(a)*d*.58-r*Math.sin(q*PI)*(.4+(k%4)*.24);
+      const color=pal?[pal.base,pal.light,'#fffcea'][k%3]:['#fff9cb','#fff','#8bf8e7'][k%3];
+      c.save();c.translate(x,y);c.rotate(a+q*1.74);
+      if(k%2)rr(c,-r*.034,-r*.071,r*.068,r*.148,r*.023,color);
+      else dot(c,0,0,r*.049,color);
+      c.restore();
+    }c.restore();
+  }
+  draw(level,state,fx={},time=0){
+    if(!this.w||!this.h||!this.r)return;
+    if(level!==this.level)this.resize(level);
+    if(this.mask!==state.mask)this.rebuild(state.mask);
+    const c=this.c;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,this.el.width,this.el.height);
+    c.drawImage(this.cache,0,0);
+    c.setTransform(this.dpr,0,0,this.dpr,0,0);
+    const cubes=[[state.main,fx.main||{},false]];
+    if(state.echo)cubes.push([state.echo,{...fx.echo,overlap:state.main.x===state.echo.x&&state.main.y===state.echo.y},true]);
+    const rank=([s,f])=>{const p=pose(s,f.motion).center;return p[0]+p[1];};
+    cubes.sort((a,b)=>rank(a)-rank(b)||Number(a[2])-Number(b[2]));
+    for(const row of cubes)this.cube(c,...row);
+    if(state.echo&&state.main.x===state.echo.x&&state.main.y===state.echo.y&&!fx.main?.motion&&!fx.echo?.motion){
+      const [x,y]=this.p([state.main.x+.76,state.main.y+.29,1.17]);
+      c.save();c.translate(x,y);const d=Math.max(9,Math.min(14,this.r*.2));
+      rr(c,-d,-d*.7,d*2.5,d*1.4,d*.58,'#fef6e9','#785797',1.5);
+      rr(c,-d*.65,-d*.34,d*.69,d*.68,2,'#2f5879');
+      path(c,[[d*.68,-d*.45],[d*1.14,0],[d*.68,d*.45],[d*.22,0]],'#9063ba',null);
+      c.restore();
+    }
+    for(const [s,f] of cubes)if(f.splash)this.splash(c,s,f.splash);
+  }
+}
+globalThis.EchoArt={Board,INK,tileSample};
+})();
+
+</script>
+
+<script>
+(()=>{
+'use strict';
+const E=EchoEngine,A=EchoArt,Ls=EchoLevels.map(E.prepare),$=x=>document.querySelector(x),key='chromafold.echo200.v1',dirs={U:'↑',R:'→',D:'↓',L:'←'},symbols=['·','●','◆','▲','✦'];
+const canvas=$('#board'),board=new A.Board(canvas),picker=$('#levels'),chapterPicker=$('#chapters'),result=$('#victory');
+const chapters=Array.isArray(globalThis.EchoChapters)?globalThis.EchoChapters:['回声印样'];
+const chapterOf=l=>l.chapter||1;
+let saved={};try{const raw=localStorage.getItem(key);saved=JSON.parse(raw||'{}')||{};if(!raw){const old=JSON.parse(localStorage.getItem('chromafold.echo.v1')||'{}')||{};saved={sound:old.sound,motion:old.motion,flat:old.flat};}}catch{}
+const runs=Object.create(null),wins=Object.create(null);
+for(const l of Ls){const set=saved.run?.[l.id];if(typeof set==='string')runs[l.id]=set;if(Number.isInteger(saved.won?.[l.id])&&saved.won[l.id]>=0)wins[l.id]=saved.won[l.id];}
+let i=Number.isInteger(saved.level)&&Ls[saved.level]?saved.level:0,l,s,past,motion=saved.motion??!matchMedia('(prefers-reduced-motion: reduce)').matches,sound=saved.sound===true,flat=saved.flat===true,fx=null,anim=0,audio;
+let dirty=false,saveTimer=0,menuChapter=0;
+function flush(){
+ if(!dirty)return;
+ clearTimeout(saveTimer);saveTimer=0;
+ try {localStorage.setItem(key,JSON.stringify({level:i,run:runs,won:wins,flat,motion,sound}));dirty=false;$('#saved-note').textContent='';}
+ catch{$('#saved-note').textContent=' · 浏览器无法保存，当前仍可玩';}
+}
+function save(now=false){
+ dirty=true;clearTimeout(saveTimer);
+ if(now)flush();else saveTimer=setTimeout(flush,180);
+}
+window.addEventListener('pagehide',flush);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush();});
+function effect(tag){if(!sound)return;try{audio ||= new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});const now=audio.currentTime,notes=tag==='win'?[392,523,659]:tag==='print'?[330,494]:[tag==='blocked'?170:261];notes.forEach((freq,n)=>{const o=audio.createOscillator(),v=audio.createGain(),t=now+n*.09;o.frequency.value=freq;v.gain.setValueAtTime(.0001,t);v.gain.exponentialRampToValueAtTime(.068,t+.02);v.gain.exponentialRampToValueAtTime(.0001,t+.22);o.connect(v).connect(audio.destination);o.start(t);o.stop(t+.23);});}catch{}}
+function stage(index){i=index;l=Ls[i];s=E.initial(l);past=[s];const trail=runs[l.id]||'';let n=0;while(n<trail.length){const q=E.move(l,s,trail[n]);if(!q)break;past.push(q);s=q;n++;}runs[l.id]=trail.slice(0,n);result.close();fx=null;paint(l.intro||'');save();}
+function colored(id,ttl,tag='b'){const e=document.createElement(tag),ink=A.INK[id];e.className='face';e.style.background=ink.dark;e.textContent=symbols[id];e.title=ttl+' · '+ink.name;e.setAttribute('aria-label',e.title);return e;}
+function readCube(prefix,c){const roles=['顶','底','北','东','南','西'];const old=$('#'+prefix+'-bottom');const bottom=c.faces[c.o[1]];old.style.background=A.INK[bottom].dark;old.textContent=symbols[bottom];old.title='当前底面 · '+A.INK[bottom].name;$('#'+prefix+'-faces').replaceChildren(...c.o.map((id,j)=>colored(c.faces[id],roles[j],'i')));}
+function renderMenu(){
+ const ch=chapterOf(l);
+ if(menuChapter!==ch||!picker.options.length){
+  picker.replaceChildren(...Ls.flatMap((item,j)=>chapterOf(item)===ch?[new Option(String(j+1).padStart(3,'0')+' · '+item.title+(Object.hasOwn(wins,item.id)?' ✓':''),j)]:[]));menuChapter=ch;
+ }
+ for(const option of picker.options){
+  const j=+option.value,item=Ls[j], label=String(j+1).padStart(3,'0')+' · '+item.title+(Object.hasOwn(wins,item.id)?' ✓':'');
+  if(option.text!==label)option.text=label;
+ }
+ chapterPicker.value=String(ch);picker.value=String(i);
+}
+chapterPicker.replaceChildren(...chapters.map((name,j)=>new Option('第'+(j+1)+'章 · '+name,j+1)));
+chapterPicker.addEventListener('change',()=>{const first=Ls.findIndex(q=>chapterOf(q)===+chapterPicker.value);if(first>=0)stage(first);});
+function paint(message){
+ const won=E.won(l,s);$('#issue').textContent=String(i+1).padStart(3,'0')+' / '+String(Ls.length).padStart(3,'0')+' · '+(chapters[chapterOf(l)-1]||'');
+ $('#level-title').textContent=l.title;$('#subtitle').textContent=l.subtitle||'回声印样';$('#intro').textContent=l.intro||'用对应底色盖齐印记，并让印石抵达对应旗帜。';
+ $('#step-count').textContent=String(s.moves);$('#ink-count').textContent='印记 '+s.mask.toString(2).replaceAll('0','').length+' / '+l.count;
+ $('#status').textContent=won?'这份印样已装订。':message||'';
+ $('#echo-stone').hidden=$('#queue-wrap').hidden=!s.echo;readCube('main',s.main);if(s.echo){readCube('echo',s.echo);const a=E.effectiveEcho(s);$('#queue').textContent=dirs[a]||'—';$('#queue').title=a?'实际执行方向 '+dirs[a]:'第一拍回声不动';$('#mirror').textContent=s.mirror?'反向模式':'同向模式';}
+ for(const b of document.querySelectorAll('[data-dir]'))b.disabled=won;
+ $('[data-action=undo]').disabled=past.length<2;
+ for(const [name,v] of [['sound',sound],['motion',motion],['flat',flat]]){const b=$('[data-action='+name+']');b.setAttribute('aria-pressed',!!v);b.textContent=name==='flat'?(v?'立体图':'平面图'):(name==='sound'?'声音':'动效')+(v?'开':'关');}
+ if(picker.value!==String(i)||won)renderMenu();
+ scheduleDraw();
+}
+function animatePiece(piece,elapsed){if(!piece)return{};if(piece.bump)return elapsed<140?{bump:{a:piece.action,t:elapsed/140}}:{};
+ let from=piece.from,t=elapsed;
+ for(const frame of piece.frames){const d=frame.kind==='slide'?145:frame.kind==='spin'?150:185;if(t<d)return {motion:{from,to:frame,t:t/d,faces:piece.from.faces}};t-=d;from=frame;}
+ return {};
+}
+function scheduleDraw(){if(!anim)anim=requestAnimationFrame(redraw);}
+function redraw(now){
+ anim=0;board.setFlat(flat);board.resize(l);
+ if(!fx||!motion||now-fx.at>=480){fx=null;board.draw(l,s);return;}
+ const age=now-fx.at, a={main:animatePiece(fx.move.main,age),echo:animatePiece(fx.move.echo,age)};
+ const events=fx.move.events;
+ if((events.includes('swap')||events.includes('stamp'))&&age>181){
+  for(const [name,f] of [['main',fx.move.main],['echo',fx.move.echo]]){
+   if(f?.landed&&(events.includes('swap')||/^[TNDAB]/.test(f.landed)))a[name].splash={id:f.to.faces[f.to.o[1]],t:Math.min(1,(age-181)/249)};
+  }
+ }
+ board.draw(l,s,a,now);anim=requestAnimationFrame(redraw);
+}
+const messageFor=events=>{
+ const has=k=>events.includes(k);
+ const text=[];
+ if(has('mirror'))text.push('镜印切换，下一拍回声方向翻转。');
+ if(has('swap'))text.push('换墨台交换了两枚印石此刻的底面墨色。');
+ if(has('narrow'))text.push('窄栈冲突：印石无法同时进格或对向换位。');
+ if(has('duet'))text.push('双印同拍落下。');
+ else if(has('stamp'))text.push('印记已盖。');
+ if(events.some(t=>t.endsWith(':negative')))text.push('负片将接触面换成自己的颜色。');
+ if(has('main:blocked'))text.push(s.echo?'主印受阻；回声的这一拍照常。':'主印过不去。');
+ if(has('echo:blocked'))text.push('回声受阻，当前拍仍已执行。');
+ return text.join(' ');
+};
+function act(a){
+ if(!E.validAction(l,a)||result.open||E.won(l,s))return;
+ const prev=s,v=E.trace(l,s,a);if(!v?.state){effect('blocked');paint('这一面过不去；这拍没有计数。');return;}
+ s=v.state;past.push(s);runs[l.id]+=a;
+ // When a player issues a fresh tap, snap any old animation to its real endpoint before drawing the new one.
+ fx=motion?{move:v,at:performance.now()}:null;
+ const won=E.won(l,s);if(won)wins[l.id]=Math.min(wins[l.id]??Infinity,s.moves);
+ save(won);paint(messageFor(v.events));effect(won?'win':s.mask!==prev.mask?'print':v.main.bump?'blocked':'move');
+ if(won){$('#result').textContent='《'+l.title+'》用 '+s.moves+' 拍装订完成。';$('#victory [data-action=next]').hidden=i+1>=Ls.length;result.showModal();}
+}
+function ui(name){
+ if(name==='rules'){$('#rules').showModal();return;}
+ if(name==='next'){if(i+1<Ls.length)stage(i+1);return;}
+ if(name==='restart'){runs[l.id]='';stage(i);paint('已回到卷首。');return;}
+ if(name==='undo'&&past.length>1){past.pop();s=past.at(-1);runs[l.id]=runs[l.id].slice(0,-1);fx=null;paint('已撤销一拍，回声队列也已恢复。');save();return;}
+ if(name==='motion')motion=!motion;
+ if(name==='sound'){sound=!sound;effect('print');}
+ if(name==='flat')flat=!flat;
+ paint('');save();
+}
+const rules=[
+ ['.','每按一次方向，主印尝试滚过一格；滚动会换底面。主印与紫色回声可在同一格叠放，不会碰撞。'],
+ ['P1','蘸色台：给接触的面染色。所有颜色都有不同几何形状。'],
+ ['T2','常规印记：需要对应的底色。空白底面可通过但不会留下印迹，错误非空底色会挡住。'],
+ ['N1','负片：红色负片吃蓝墨，蓝色负片吃红墨；每次带互补色落上才会盖印并换成负片本色。空白面可通过，不留印。'],
+ ['D1','双印：主印与回声要在同一拍落进两块双印，并分别带对底色；分两次踩不算。空白可通过，错误非空底色挡路。'],
+ ['X','换墨台：同一拍结束时，两枚印石共站且至少一枚刚到，交换它们此刻的底面颜料。'],
+ ['O','窄栈：通常两印不碰撞，但窄栈一格只容一枚。空格抢入、对穿窄栈边、驶入未能离开的印石都会受阻。'],
+ ['A1','方印只认主印，菱印只认回声。底色规则不变：错的非空色挡路，空白或另一枚印石可通过合法落点，但不会盖上。'],
+ ['M','镜印：主印落在这里会切换回声的同向或反向模式，从下一拍起生效；反向模式中上下、左右都会对换。'],
+ ['!','留白格：只有空白底面可以通过。'],
+ ['exit','旗帜：盖完所有目标后，主印到绿旗，回声到紫旗。若旗和印共格，仍必须给印盖章。'],
+ ['.','回声总是晚一拍：首拍静止，随后执行上一方向。带回声的关卡，即便两枚印石都受阻也消耗一拍并更新队列。单印关被挡不计数。没有拍数上限，随时可以撤销或重开。']
+];
+for(const [tile,copy] of rules){const li=document.createElement('li'),c=document.createElement('canvas');c.width=c.height=64;A.tileSample(c,tile);li.append(c,copy);$('#rules-list').append(li);}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b?.dataset.dir)act(b.dataset.dir);else if(b?.dataset.action)ui(b.dataset.action);});
+picker.addEventListener('change',()=>stage(+picker.value));
+document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||e.altKey||e.ctrlKey||e.metaKey||e.repeat||e.target.closest('select,input,textarea,summary'))return;
+ const k=e.key.toLowerCase(),a={arrowup:'U',w:'U',arrowright:'R',d:'R',arrowdown:'D',s:'D',arrowleft:'L',a:'L',q:'Q',e:'E'}[k];
+ if(a){e.preventDefault();act(a);}else if(k==='z'||k==='r'){e.preventDefault();ui(k==='z'?'undo':'restart');}
+});
+let down=null;
+canvas.addEventListener('pointerdown',e=>{if(!e.isPrimary||e.button!==0)return;down=[e.clientX,e.clientY];try{canvas.setPointerCapture(e.pointerId);}catch{}});
+canvas.addEventListener('pointerup',e=>{if(!down)return;const dx=e.clientX-down[0],dy=e.clientY-down[1];down=null;
+ if(Math.hypot(dx,dy)>18){act(Math.abs(dx)>=Math.abs(dy)?dx>0?'R':'L':dy>0?'D':'U');return;}
+ const b=canvas.getBoundingClientRect(),a=board.pick(e.clientX-b.left,e.clientY-b.top,s.main);if(a)act(a);
+});
+canvas.addEventListener('pointercancel',()=>{down=null;});
+stage(i);new ResizeObserver(scheduleDraw).observe(canvas);
+})();
+
+</script>
+</body></html>

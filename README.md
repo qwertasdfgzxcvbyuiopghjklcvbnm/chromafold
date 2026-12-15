@@ -22,3 +22,9 @@
 感谢 **Good Heart Games** 的 [SideStamp](https://store.steampowered.com/app/5518040/SideStamp/)。是它的公开预告让这个项目有了起点。《翻印》是独立制作的非官方致敬作品，与原作团队无关联。也期待 SideStamp 正式发售，喜欢这类解谜的朋友可以在 Steam 把它加入愿望单。
 
 感谢 **OpenAI 的 6.3 Astra** 参与《翻印》的实现、关卡验证和推广视频制作。
+
+## 迟一拍 · 200 关
+
+[查看无答案版与下载说明](echo-200/README.md) · [单文件网页](echo-200/CHROMAFOLD-Echo200.html) · [离线 ZIP](echo-200/Chromafold-Echo200-Play.zip)
+
+八章各 25 关，新增迟一拍的回声、同拍合印、窄门互挡和递墨。每关都存在 50 拍内的解，玩家拍数不限。与上方千关篇分别发行，原版仍可下载。
